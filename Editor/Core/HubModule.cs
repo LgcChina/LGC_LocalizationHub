@@ -14,6 +14,13 @@ namespace LgcChina.LocalizationHub
         internal readonly Func<string> Status, Details;
         internal readonly Func<bool> IsActive, HasTitles;
         internal readonly UiCatalog Catalog;
+        internal readonly bool Online;
+        internal PatchInfo Available;
+        internal string InstalledVersion;
+        internal byte[] Baseline;
+        internal bool HasUpdate=>Online && Installed && Available!=null &&
+            (InstalledVersion==null || new Version(Available.version)>new Version(InstalledVersion));
+        private string ReceiptPath=>PathName+".source";
         private readonly Func<bool> detectAssets;
         internal bool Detected, Conflict;
         internal string TargetVersion, Error, Note;
@@ -24,11 +31,13 @@ namespace LgcChina.LocalizationHub
         internal bool Active => !Conflict && IsActive();
         internal HubModule(string id, string name, string kind, string desc, string target,
             Action start, Action stop, Action read, Func<bool> applied, Func<string> status, Func<string> details,
-            Func<bool> titles = null, Action toggle = null, UiCatalog catalog = null, Func<bool> detect = null)
+            Func<bool> titles = null, Action toggle = null, UiCatalog catalog = null, Func<bool> detect = null, bool online = false)
         {
             Id=id; Name=name; Kind=kind; Description=desc; Target=target;
             Start=start; Stop=stop; Read=read; IsActive=applied; Status=status; Details=details;
             HasTitles=titles; ToggleTitles=toggle; Catalog=catalog; detectAssets=detect;
+            Online=online;
+            if(online) Available=PatchFeed.Seed(id);
         }
         internal void Detect(UnityEditor.PackageManager.PackageInfo[] packages)
         {
@@ -68,7 +77,9 @@ namespace LgcChina.LocalizationHub
             if(!Installed || Conflict) { if(IsActive()) Stop(); return; }
             try
             {
-                var count=Inspect(File.ReadAllBytes(PathName));
+                var local=File.ReadAllBytes(PathName);
+                var count=Inspect(local);
+                if(Online) ReadReceipt(local);
                 Read(); Count=Catalog?.Count??count;
                 if(Enabled && Detected) Start();
                 else if(IsActive()) Stop();
@@ -85,14 +96,58 @@ namespace LgcChina.LocalizationHub
         }
         internal void InstallBuiltIn()
         {
-            var bytes=HubStorage.BuiltIn(Id);
+            if(Online) throw new InvalidOperationException("此模块需要下载词典。");
+            Install(HubStorage.BuiltIn(Id),null);
+        }
+        private void ReadReceipt(byte[] local)
+        {
+            Baseline=null;
+            InstalledVersion=null;
+            // Existing 0.3 users have an editable JSON only. Recognise the exact
+            // published bytes without rewriting them or requiring any network.
+            var seed=PatchFeed.Seed(Id);
+            if(File.Exists(ReceiptPath))
+            {
+                try
+                {
+                    if(new FileInfo(ReceiptPath).Length>6*1024*1024) throw new InvalidDataException();
+                    var copy=JsonUtility.FromJson<PatchReceipt>(File.ReadAllText(ReceiptPath));
+                    var original=Convert.FromBase64String(copy.data);
+                    copy.patch.Verify(Id,original);
+                    UiCatalog.Parse(original);
+                    Baseline=original;
+                    InstalledVersion=copy.patch.version;
+                    if(new Version(InstalledVersion)>new Version(Available.version)) Available=copy.patch;
+                    return;
+                }
+                catch(Exception) { Note="词典来源记录不可用，已保留本地译文。"; }
+            }
+            if(HubStorage.Hash(local)==seed.sha256) { Baseline=local; InstalledVersion=seed.version; }
+        }
+        internal void InstallOnline(PatchInfo info,byte[] incoming)
+        {
+            if(!Online || Conflict) throw new InvalidOperationException("当前模块不允许安装在线补丁。");
+            info.Verify(Id,incoming);
+            var local=Installed ? File.ReadAllBytes(PathName) : null;
+            if(local!=null) ReadReceipt(local);
+            if(local!=null && InstalledVersion!=null && new Version(info.version)<new Version(InstalledVersion))
+                throw new InvalidDataException("已安装较新的词典，已跳过旧版本。");
+            var merged=UiCatalog.Merge(incoming,local,local==null ? null : Baseline);
+            var receipt=new PatchReceipt{patch=info,data=Convert.ToBase64String(incoming)};
+            Install(merged,Encoding.UTF8.GetBytes(JsonUtility.ToJson(receipt)));
+        }
+        private void Install(byte[] bytes,byte[] receipt)
+        {
             Inspect(bytes);
             var original=Installed ? File.ReadAllBytes(PathName) : null;
             var wasEnabled=Enabled;
-            if(original!=null && !original.SequenceEqual(bytes)) HubStorage.Write(PathName+".bak",original);
-            HubStorage.Write(PathName,bytes);
+            var prior=Online && File.Exists(ReceiptPath) ? File.ReadAllBytes(ReceiptPath) : null;
+            bool changed=original==null || !original.SequenceEqual(bytes);
+            if(changed && original!=null) HubStorage.Write(PathName+".bak",original);
             try
             {
+                if(receipt!=null) HubStorage.Write(ReceiptPath,receipt);
+                if(changed) HubStorage.Write(PathName,bytes);
                 HubStorage.Enable(Id,original==null || wasEnabled);
                 Sync();
                 if(Error!=null) throw new InvalidDataException(Error);
@@ -101,10 +156,16 @@ namespace LgcChina.LocalizationHub
             }
             catch
             {
-                if(original!=null) HubStorage.Write(PathName,original); else File.Delete(PathName);
+                if(changed) RestoreFile(PathName,original);
+                if(receipt!=null) RestoreFile(ReceiptPath,prior);
                 HubStorage.Enable(Id,wasEnabled);
                 Sync(); throw;
             }
+        }
+        private static void RestoreFile(string path,byte[] bytes)
+        {
+            if(bytes==null) File.Delete(path);
+            else HubStorage.Write(path,bytes);
         }
         internal void Remove()
         {
@@ -113,6 +174,8 @@ namespace LgcChina.LocalizationHub
             HubStorage.Write(PathName+".bak",bytes);
             SetEnabled(false);
             File.Delete(PathName);
+            if(Online) File.Delete(ReceiptPath);
+            Baseline=null; InstalledVersion=null;
             Count=0; Error=null; Note="已移除，上一份词典备份为 .bak。";
         }
     }

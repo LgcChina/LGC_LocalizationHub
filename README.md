@@ -1,18 +1,31 @@
 # LGC 汉化中心
 
-在 Unity 的 **LGC → 汉化中心** 为 Mochie Shaders、Bakery、Modular Avatar、VRCFury 和 VRChat SDK 分别安装简体中文界面。五份词典都在包内，选中某个模块才会安装到当前工程。中心只处理编辑器显示，原插件需另行安装。
+通过 Unity 的 **LGC → 汉化中心** 管理简体中文补丁。**Mochie Shaders 和 Bakery GPU Lightmapper** 在线下载词典，**Modular Avatar、VRCFury 和 VRChat SDK** 使用内置词典。所有模块分别启用，安装完成后均可离线使用。目标插件需另行安装。
 
-[订阅地址](https://lgcchina.github.io/LGC-VRC-Packages/index.json) · [下载发行包](https://github.com/LgcChina/LGC_LocalizationHub/releases/latest) · [AI 接入指南](AI_LOCALIZATION.md) · [更新记录](CHANGELOG.md)
+[订阅地址](https://lgcchina.github.io/LGC-VRC-Packages/) · [下载发行包](https://github.com/LgcChina/LGC_LocalizationHub/releases/latest) · [AI 接入指南](AI_LOCALIZATION.md) · [更新记录](CHANGELOG.md)
 
 ## 安装与升级
 
 需要 Unity 2022.3 及 VRChat SDK Base 提供的 Harmony。同一工程选择一种安装方式。
 
-- **VCC / ALCOM**　添加或刷新 [LGC VRC Packages](https://lgcchina.github.io/LGC-VRC-Packages/index.json) 订阅，搜索 **LGC 汉化中心**（`com.lgcchina.localization-hub`），安装到目标工程。
+- **VCC / ALCOM**　打开 [LGC VRC Packages 订阅页](https://lgcchina.github.io/LGC-VRC-Packages/)，添加或刷新订阅，搜索 **LGC 汉化中心**（`com.lgcchina.localization-hub`）并安装。
 - **手动安装**　从 Release 下载 `com.lgcchina.localization-hub-*.zip`，解压到工程的 `Packages/com.lgcchina.localization-hub`，目录内应直接包含 `package.json` 和 `Editor`。
 - **Unity 导入包**　打开工程，双击 Release 里的 `.unitypackage` 并完整导入到 `Assets/LGC/LocalizationHub`。
 
-编译完成后进入 **LGC → 汉化中心**，在需要的模块上点 **安装并启用**。未安装原插件时会显示“等待原插件”。导入原插件后等待重新编译，必要时点 **重新检测**、重新选中材质或重开窗口。停用只撤销对应模块的显示修改。MA、VRCFury 和 SDK 在启用后还能单独开关中文组件标题。
+需要手动粘贴到包管理器时，复制下方订阅地址。
+
+```text
+https://lgcchina.github.io/LGC-VRC-Packages/index.json
+```
+
+## 安装和更新补丁
+
+1. 编译完成后打开 **LGC → 汉化中心**。Mochie 和 Bakery 点 **下载并安装**，其余三个模块点 **安装并启用**。
+2. **检查词典更新** 会读取在线索引。已有更新的模块可单独点 **更新词典**。首次安装也可以先检查再下载。**重新检测** 只检查本机插件和词典。启动 Unity 不会自动联网或替换译文。
+3. 下载中可以取消。已经安装的词典无需联网即可重载。连接异常会重试一次，校验失败保留原文件。GitHub 无法访问时，在 **详情 → 导入离线词典** 中选择与卡片当前版本匹配的原始 JSON。请勿在导入前修改内容、换行或编码。
+4. 未安装原插件时会显示“等待原插件”。导入原插件后等待重新编译，必要时点 **重新检测**、重新选中材质或重开窗口。MA、VRCFury 和 SDK 启用后还可以单独开关中文组件标题。
+
+在线下载只接收已注册模块的 JSON 数据。首次词典版本为 1.0.0，来自本项目已发布的固定提交。后续版本由同仓库的 `patches` 分支提供。索引不可用时可直接安装起始版本，原有的本地版本保持可用。下载前检查最低中心版本，写入前核对模块、长度、SHA-256、键值和占位符。每份词典最大 4 MiB。
 
 ## 从旧版迁移
 
@@ -20,7 +33,7 @@
 
 - **旧 MA / VRCFury / SDK 中文拓展**　先备份 `com.lgcchina.ma-fury-localization` 中 `Editor/Localization` 下自行编辑过的 JSON。停用旧模块并移除旧拓展，保留原插件。在中心分别安装需要的模块。若检测到旧拓展，中心会跳过这三个模块，避免重复汉化。需要保留自定义译文时，将修改合并到当前工程的用户词典，点 **重载词典**。
 - **旧 Mochie Shaders 中文整包**　旧包 `com.lgcchina.mochies-shaders` 含着色器本体。**请先备份工程，在副本中验证迁移。** 按 [Mochie 官方项目](https://github.com/MochiesCode/Mochies-Unity-Shaders) 的说明迁移到原版，检查材质引用、贴图和实际渲染效果，再启用中心的 Mochie 模块。中心不会卸载旧包、安装着色器或改写材质引用。
-- **已有汉化中心**　沿用同一种安装方式升级。保留用户词典和启停设置，原有 MA、VRCFury、SDK 词典可以继续使用。无需另下离线包，也无需清空配置。
+- **从 0.3.0 升级**　已安装的 Mochie 和 Bakery 继续使用现有词典，无须卸载或重新下载。保留已有开关、用户词典和备份。原版词典按 1.0.0 识别，无法匹配来源的自定义词典会标为“本地版”，第一次合并以现有译文为准。旧 Unity 导入包可能留下先前的内置资源，在线模块不读取这些残留文件。
 
 ## 可选模块
 
@@ -49,13 +62,15 @@ Mochie 和 Bakery 的 `entries` 按完整英文原文匹配，大小写、空格
 }
 ```
 
-更新主包后，Mochie 和 Bakery 自动补用内置词典中新出现的键。已有键以本地译文为准。需要采用所有新版译文时，备份后点击 **恢复内置词典**。MA、VRCFury 和 SDK 使用各自的词典结构，更新后继续使用现有用户文件。要采用新版的整份词典，请先另存自定义修改，再点 **恢复内置词典** 并手动合并改动。
+**在线词典**　下载成功后，同目录的 `.source` 文件记录已校验的原版词典及版本，供下次更新对比。直接编辑正常的 `.zh-Hans.json` 文件即可。合并会保留自行修改和增加的译文，对未修改的词条采用官方修订。首次合并无法识别来源时保留本地同名译文。在线原件未修改时，中心可用缓存补齐缺键。请单独备份重要修改，`.bak` 仅保留最近一次备份。卸载会移除该模块当前词典和来源记录。
+
+**内置词典**　MA、VRCFury 和 SDK 继续使用各自的词典结构。升级主包后保留用户文件。要采用新版全部译文，请先另存自定义修改，再点 **恢复内置词典** 并合并需要的改动。
 
 开启 Mochie 或 Bakery 详情中的 **收集未翻译的英文标签**，浏览需要排查的窗口和面板，再导出 JSON。收集只在本次会话的本地内存中进行，每个模块最多 2000 条。它仅覆盖已接入绘制入口中的部分短英文，无法自动发现绕过入口的弹窗和多行帮助文本。先人工排除专名和无关文字，填入译文后再合并到词典。导出文件包含空值，不能直接覆盖现用词典。
 
 ## Bakery 使用和兼容性
 
-导入原版 Bakery 后，在 **LGC → 汉化中心 → 工具** 中找到 **Bakery GPU Lightmapper**，点击 **安装并启用**。通过原菜单 **Bakery → Render lightmap...** 打开窗口。启用了 Tools 菜单选项时，入口在 **Tools → Bakery**。切换汉化不需要重新烘焙。用 **详情 → 定位词典** 可编辑当前工程的 `bakery.zh-Hans.json`。
+导入原版 Bakery 后，在 **LGC → 汉化中心 → 工具** 中找到 **Bakery GPU Lightmapper**，点击 **下载并安装**。通过原菜单 **Bakery → Render lightmap...** 打开窗口。启用了 Tools 菜单选项时，入口在 **Tools → Bakery**。切换汉化不需要重新烘焙。用 **详情 → 定位词典** 可编辑当前工程的 `bakery.zh-Hans.json`。
 
 本版依据原版窗口标示的 1.98 制作。保留 Unity 的菜单命令路径、对象类型、资产名、格式名和用户输入。原生进度窗口、控制台日志、外部程序、未接入的烘焙流程弹窗和第三方扩展可能仍显示英文。未验证其他 Bakery 版本。检测按类型与方法签名进行，入口不匹配时查看模块详情。
 
@@ -65,7 +80,7 @@ Mochie 和 Bakery 的 `entries` 按完整英文原文匹配，大小写、空格
 
 点击窗口底部的 **AI 接入指南** 可在文件管理器定位 [AI_LOCALIZATION.md](AI_LOCALIZATION.md)。文档附有新工具接入示例、漏翻排查步骤和可直接复制的提示词。
 
-- `Editor/Core/LocalizationTool.cs` 注册模块，`HubModule.cs` 负责检测、校验、安装与还原，`HubStorage.cs` 管理路径、原子写入及配置。`Editor/Adapters` 下每个目标有独立显示适配器。新增工具时使用稳定的模块 ID、目标包名、独立 Harmony ID 和可撤销的启停方法，在注册表中接入检测、状态、词典和入口。内置词典按稳定 ID 存放在 `Editor/Data` 下，安装时只读取本地文件。
+- `Editor/Core/LocalizationTool.cs` 注册模块，`HubModule.cs` 负责检测、校验、安装与还原，`HubStorage.cs` 管理路径、原子写入及配置。`Editor/Adapters` 下每个目标有独立显示适配器。新增工具时使用稳定的模块 ID、目标包名、独立 Harmony ID 和可撤销的启停方法，在注册表中接入检测、状态、词典和入口。内置词典在 `Editor/Data`，在线词典源文件和版本在 `Patches~`。主包只分发适配器和三份内置词典。
 - 上游仅增加或调整文案时，优先维护词典。若重命名方法、改变参数签名或改用新的绘制方式，还需调整对应适配器。遇到跳过的入口可展开详情排查。未知文字保留原样。
 - 新增 IMGUI 插件可参考 `Editor/Adapters/Bakery/BakeryAdapter.cs`。用 `UiCatalog` 管理词典、显示副本和缺词。通过 `ScopedImGui.Attach` 指明目标类型、方法和参数，只在这些调用点翻译标准控件的显示参数。不能全局改写所有字符串常量、输入框值、路径或 Unity 公共控件。UI Toolkit、自绘控件和特殊动态文本需另行接入。
 - Bakery 可以安装在 Assets 下，通过编辑器窗口和辅助类型检测，独立于 MA/Fury 冲突判断。枚举下拉的索引与原值常常不同，例如 MonoSH 为 6、两种 OIDN 分别为 100 和 101，部分 Auto 为 1000。仅为明确列出的枚举和序列化字段映射文字，保留原始值。遇到不支持的类型或未知选中值时回退到原控件。
@@ -74,13 +89,21 @@ Mochie 和 Bakery 的 `entries` 按完整英文原文匹配，大小写、空格
 - 中文工程路径下，某些 Unity Mono 环境调用 `Assembly.GetName()` 会报告 `Illegal byte sequence`。优先按程序集限定名获取类型，枚举可选插件时读取 `Assembly.FullName`。不要直接修补 SDK 闭合泛型约束检查器，沿用带范围检查的显示调用。
 - 两种发行格式共用脚本和资源 GUID。保持 `.meta`、包名、程序集名、工具目录和配置键稳定。若同一工程同时存在两个副本，先备份用户词典，再保留一种安装方式。菜单提示缺少 SDK 时，检查 SDK Base、脚本编译和 Harmony 引用。
 
+## 单独发布在线译文
+
+在完整源码中修改 `Patches~/<id>.zh-Hans.json`，提高 `Patches~/versions.json` 中该模块的版本。运行 `python -B Tools~/patches.py --out ../patches`，输出目录应是本仓库 `patches` 分支的独立检出目录。先检查差异，再将新词典和索引一起提交到该分支。保留旧的按 SHA-256 命名的文件，供已安装用户重新下载。详见 [AI 接入指南](AI_LOCALIZATION.md)。
+
+已有绘制入口的词典更新可以独立发布。新增模块、调整适配代码或扩展新的界面类型仍需更新主程序。
+
 ## 生成发行包
 
-在源码根目录使用 Python 3.10 及以上版本执行 `python Tools~/build.py --out ../dist`。脚本仅随源码提供，检查模块注册、词典、版本和 GUID，生成 VPM ZIP、Unity 导入包、`package.json` 与 `SHA256SUMS.txt`。发布时将这四个文件放在相同版本的 GitHub Release 下。更新版本时同步修改包清单、下载链接和工具版本常量，保留已有的资源 GUID。
+在源码根目录使用 Python 3.10 及以上版本执行 `python -B Tools~/build.py --out ../dist`。脚本仅随源码提供，检查模块注册、词典、版本和 GUID，生成 VPM ZIP、Unity 导入包、`package.json` 与 `SHA256SUMS.txt`。发布时将这四个文件放在相同版本的 GitHub Release 下。更新版本时同步修改包清单、下载链接和工具版本常量，保留已有的资源 GUID。
 
 在本次 Unity 2022.3 测试中，带原文件名的 gzip 头会导致导入器显示空列表。脚本使用无文件名的 gzip 头。发布前请预检导入列表，并在未安装另一种发行格式的环境中做首次导入测试。
 
 ## 验证范围
+
+0.4.0 在现有 Worlds 工程升级测试。验证项目包括两份在线词典的实际下载与 SHA-256 校验、离线重载、停用与恢复、Mochie 水体控件、三份内置词典读取和 SDK 显示接入。使用测试数据验证版本比较、拒绝损坏文件、用户译文与新增键合并。MA、VRCFury 在此工程未安装，实际组件界面未验证。
 
 0.3.0 在已有的 Unity 2022.3.22f1 Worlds 工程验证了升级、五个模块的检测、指南定位和三份新增内置词典的安装、重载及停用。SDK 已接入并确认 “Raycast Direction” 显示为“射线方向”。工程未安装 MA 或 VRCFury，这两个模块只验证了词典读取及等待状态，尚未验证实际组件界面。
 

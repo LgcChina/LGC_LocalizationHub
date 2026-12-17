@@ -1,0 +1,10 @@
+{
+  "mochie": {
+    "version": "1.0.0",
+    "minHub": "0.4.0"
+  },
+  "bakery": {
+    "version": "1.0.0",
+    "minHub": "0.4.0"
+  }
+}

@@ -10,16 +10,16 @@ namespace LgcChina.LocalizationHub
     [InitializeOnLoad]
     internal static class LocalizationTool
     {
-        internal const string Version="0.3.0";
+        internal const string Version="0.4.0";
         internal const string PackageName="com.lgcchina.localization-hub";
         internal static readonly HubModule[] All =
         {
             new HubModule("mochie","Mochie Shaders","着色器","材质面板、下拉选项、悬停提示、深度光源与水体烘焙界面","com.mochie.shaders",
                 MochieAdapter.Start,MochieAdapter.Stop,MochieAdapter.Catalog.Read,()=>MochieAdapter.IsApplied,()=>MochieAdapter.Status,()=>MochieAdapter.Details,
-                catalog:MochieAdapter.Catalog),
+                catalog:MochieAdapter.Catalog,online:true),
             new HubModule("bakery","Bakery GPU Lightmapper","工具","烘焙窗口、光源、光照贴图组、分区、体积和项目设置","Bakery · ftRenderLightmap",
                 BakeryAdapter.Start,BakeryAdapter.Stop,BakeryAdapter.Catalog.Read,()=>BakeryAdapter.IsApplied,()=>BakeryAdapter.Status,()=>BakeryAdapter.Details,
-                catalog:BakeryAdapter.Catalog,detect:BakeryAdapter.Detect),
+                catalog:BakeryAdapter.Catalog,detect:BakeryAdapter.Detect,online:true),
             new HubModule("ma","Modular Avatar","工具","组件标题、参数、提示和菜单","nadena.dev.modular-avatar",
                 MA.Initialize,MA.SetOff,()=>ModularAvatar.TranslationCatalog.Load(true),()=>MA.IsApplied,()=>MA.Status,()=>MA.Details,
                 ()=>MA.TitleTranslationEnabled,MA.ToggleTitleTranslations),
@@ -47,6 +47,7 @@ namespace LgcChina.LocalizationHub
         }
         private static void Restore()
         {
+            PatchFeed.Cancel();
             foreach(var m in All)
                 try { if(m.IsActive()) m.Stop(); } catch(Exception ex){ Debug.LogWarning("[LGC 汉化中心] "+ex.Message); }
         }

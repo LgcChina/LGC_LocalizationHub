@@ -12,6 +12,12 @@ namespace LgcChina.LocalizationHub
         private int tab;
         private string query="", open;
         private GUIStyle heading, muted, card;
+        private bool downloading;
+        private void OnInspectorUpdate()
+        {
+            if(downloading || PatchFeed.Busy) Repaint();
+            downloading=PatchFeed.Busy;
+        }
         private void OnEnable()
         {
             titleContent=new GUIContent("LGC 汉化中心");
@@ -32,11 +38,19 @@ namespace LgcChina.LocalizationHub
                 GUILayout.Label("LGC 汉化中心",heading,GUILayout.Height(26),GUILayout.Width(132));
                 GUILayout.Label("v"+LocalizationTool.Version,EditorStyles.centeredGreyMiniLabel,GUILayout.Width(50),GUILayout.Height(25));
                 GUILayout.FlexibleSpace();
+                using(new EditorGUI.DisabledScope(PatchFeed.Busy && !PatchFeed.Checking))
+                    if(GUILayout.Button(PatchFeed.Checking?"取消检查":"检查词典更新",GUILayout.Width(106),GUILayout.Height(23)))
+                    {
+                        if(PatchFeed.Checking) EditorApplication.delayCall+=PatchFeed.Cancel;
+                        else EditorApplication.delayCall+=PatchFeed.Check;
+                    }
                 if(GUILayout.Button("重新检测",GUILayout.Width(82),GUILayout.Height(23)))
                     EditorApplication.delayCall+=LocalizationTool.Detect;
                 GUILayout.Space(12);
             }
             var all=LocalizationTool.All;
+            if(!string.IsNullOrEmpty(PatchFeed.Message))
+                EditorGUILayout.HelpBox(PatchFeed.Message,PatchFeed.Failed?MessageType.Warning:MessageType.Info);
             using(new EditorGUILayout.HorizontalScope())
             {
                 GUILayout.Space(12);
@@ -114,18 +128,31 @@ namespace LgcChina.LocalizationHub
                 using(new EditorGUILayout.HorizontalScope())
                 {
                     var target=m.Detected ? "原版 "+(m.TargetVersion??"已检测") : "未检测到原插件";
-                    var source=installed ? m.Count+" 条基础词条" : "内置词典";
+                    var source=m.Online ? "在线 "+(installed ? m.InstalledVersion??"本地版" : m.Available.version) : "内置";
+                    if(installed) source+=" · "+m.Count+" 条";
                     GUILayout.Label(target+"    ·    "+source,muted,GUILayout.Height(22));
                     GUILayout.FlexibleSpace();
                     if(GUILayout.Button(open==m.Id?"收起":"详情",GUILayout.Width(56),GUILayout.Height(22)))
                         open=open==m.Id?null:m.Id;
-                    using(new EditorGUI.DisabledScope(m.Conflict))
+                    if(PatchFeed.Pending==m)
                     {
-                        if(GUILayout.Button(!installed ? "安装并启用" : m.Enabled ? "停用" : "启用",
-                            GUILayout.Width(94),GUILayout.Height(22)))
-                            Later(m,()=>{ if(!installed) m.InstallBuiltIn(); else m.SetEnabled(!m.Enabled); });
+                        if(GUILayout.Button("取消下载",GUILayout.Width(94),GUILayout.Height(22))) EditorApplication.delayCall+=PatchFeed.Cancel;
                     }
+                    else using(new EditorGUI.DisabledScope(m.Conflict || (!installed && m.Online && PatchFeed.Busy)))
+                        if(GUILayout.Button(!installed ? m.Online ? "下载并安装" : "安装并启用" : m.Enabled ? "停用" : "启用",
+                            GUILayout.Width(94),GUILayout.Height(22)))
+                            Later(m,()=>{ if(installed) m.SetEnabled(!m.Enabled);
+                                else if(m.Online) PatchFeed.Download(m); else m.InstallBuiltIn(); });
                 }
+                if(PatchFeed.Pending==m)
+                    EditorGUI.ProgressBar(GUILayoutUtility.GetRect(1,17),PatchFeed.Progress,"正在下载并校验词典");
+                else if(m.HasUpdate && !m.Conflict)
+                    using(new EditorGUILayout.HorizontalScope())
+                    {
+                        GUILayout.Label(m.InstalledVersion==null ? "可合并官方词典，保留已有译文" : "可更新至 "+m.Available.version,muted);
+                        using(new EditorGUI.DisabledScope(PatchFeed.Busy))
+                            if(GUILayout.Button("更新词典",GUILayout.Width(94))) Later(m,()=>PatchFeed.Download(m));
+                    }
                 if(m.Conflict) EditorGUILayout.HelpBox(m.Id=="mochie" ? "检测到旧版整包，请先备份并迁移到官方 Mochie。" :
                     "旧版 MA/Fury 中文拓展正在管理这些模块。请先备份自定义词典，再移除旧拓展。",MessageType.Warning);
                 if(!string.IsNullOrEmpty(m.Error)) EditorGUILayout.HelpBox(m.Error,MessageType.Warning);
@@ -145,7 +172,26 @@ namespace LgcChina.LocalizationHub
         private void DrawDetails(HubModule m)
         {
             GUILayout.Space(6);
-            GUILayout.Label(m.Target+"    ·    内置词典",muted);
+            GUILayout.Label(m.Target+"    ·    "+(m.Online?"GitHub 在线词典 "+m.Available.version:"内置词典"),muted);
+            if(m.Online && !m.Conflict)
+            {
+                using(new EditorGUI.DisabledScope(PatchFeed.Busy))
+                using(new EditorGUILayout.HorizontalScope())
+                {
+                    if(GUILayout.Button("导入离线词典"))
+                    {
+                        var path=EditorUtility.OpenFilePanel("选择 "+m.Name+" 官方词典","","json");
+                        if(!string.IsNullOrEmpty(path)) Later(m,()=>{
+                            if(new FileInfo(path).Length!=m.Available.bytes)
+                                throw new InvalidDataException("文件大小不匹配，请选择当前在线版本的原始 JSON。");
+                            m.InstallOnline(m.Available,File.ReadAllBytes(path));
+                        });
+                    }
+                    if(m.Installed && !m.HasUpdate && GUILayout.Button("重新下载并合并"))
+                        Later(m,()=>PatchFeed.Download(m));
+                }
+                GUILayout.Label("校验原始 JSON，已有自定义译文将保留。",muted);
+            }
             if(m.Active)
             {
                 GUILayout.Label(m.Status(),EditorStyles.wordWrappedLabel);
@@ -155,11 +201,12 @@ namespace LgcChina.LocalizationHub
             }
             if(m.Installed)
             {
+                using(new EditorGUI.DisabledScope(PatchFeed.Pending==m))
                 using(new EditorGUILayout.HorizontalScope())
                 {
                     if(GUILayout.Button("定位词典")) EditorUtility.RevealInFinder(m.PathName);
                     if(GUILayout.Button("重载词典")) Later(m,m.Sync);
-                    if(GUILayout.Button("恢复内置词典") && EditorUtility.DisplayDialog("重新安装词典","当前改动会备份到同目录的 .bak 文件，并替换更早的备份。","继续","取消"))
+                    if(!m.Online && GUILayout.Button("恢复内置词典") && EditorUtility.DisplayDialog("重新安装词典","当前改动会备份到同目录的 .bak 文件，并替换更早的备份。","继续","取消"))
                         Later(m,m.InstallBuiltIn);
                     if(GUILayout.Button("卸载") && EditorUtility.DisplayDialog("卸载 "+m.Name+" 汉化","仅移除本工具的词典，保留最近一次 .bak 备份。原插件不受影响。","卸载","取消"))
                         Later(m,m.Remove);

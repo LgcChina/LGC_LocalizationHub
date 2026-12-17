@@ -31,9 +31,10 @@ namespace LgcChina.LocalizationHub
         }
         private static IEnumerable<string> Placeholders(string s) =>
             Slots.Matches(s).Cast<Match>().Select(x=>x.Value).OrderBy(x=>x,StringComparer.Ordinal);
-        internal void Read()
+        internal static Dictionary<string,string> Parse(byte[] bytes)
         {
-            var local=JsonUtility.FromJson<Data>(File.ReadAllText(HubStorage.FileFor(id)));
+            HubModule.Inspect(bytes);
+            var local=JsonUtility.FromJson<Data>(Encoding.UTF8.GetString(bytes).TrimStart('\uFEFF'));
             var next=new Dictionary<string,string>(StringComparer.Ordinal);
             foreach(var e in local.entries)
             {
@@ -45,8 +46,30 @@ namespace LgcChina.LocalizationHub
                 next.Add(e.key,e.value);
             }
             if(next.Count==0) throw new InvalidDataException("词典为空。");
-            var defaults=JsonUtility.FromJson<Data>(Encoding.UTF8.GetString(HubStorage.BuiltIn(id)).TrimStart('\uFEFF'));
-            foreach(var e in defaults.entries) if(!next.ContainsKey(e.key)) next.Add(e.key,e.value);
+            return next;
+        }
+        // Compare against the last verified original, so an upstream correction can
+        // replace an untouched caption without replacing a user's translation.
+        internal static byte[] Merge(byte[] incoming,byte[] user,byte[] baseline)
+        {
+            var next=Parse(incoming);
+            if(user==null || user.SequenceEqual(incoming) || (baseline!=null && user.SequenceEqual(baseline)))
+                return incoming;
+            var local=Parse(user);
+            var before=baseline==null ? null : Parse(baseline);
+            foreach(var pair in local)
+                if(before==null || !before.TryGetValue(pair.Key,out var original) || original!=pair.Value)
+                    next[pair.Key]=pair.Value;
+            var entries=next.Select(p=>new Entry{key=p.Key,value=p.Value}).ToArray();
+            return Encoding.UTF8.GetBytes(JsonUtility.ToJson(new Data{entries=entries},true));
+        }
+        internal void Read()
+        {
+            var next=Parse(File.ReadAllBytes(HubStorage.FileFor(id)));
+            var module=LocalizationTool.All.First(m=>m.Id==id);
+            var defaults=module.Online ? module.Baseline : HubStorage.BuiltIn(id);
+            if(defaults!=null)
+                foreach(var e in Parse(defaults)) if(!next.ContainsKey(e.Key)) next.Add(e.Key,e.Value);
             words=next;
             missing.RemoveWhere(next.ContainsKey);
         }

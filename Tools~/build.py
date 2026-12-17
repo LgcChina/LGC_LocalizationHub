@@ -1,6 +1,7 @@
 import hashlib,json,io,tarfile,uuid,re,zipfile,gzip
 from pathlib import Path
 import argparse
+from patches import prepare
 
 parser=argparse.ArgumentParser(description='打包 LGC 汉化中心。校验模块词典和 Unity 资源 GUID。')
 parser.add_argument('--out',type=Path,required=True,help='产物目录，须位于本包目录之外')
@@ -29,13 +30,22 @@ assets={x.relative_to(p).as_posix():sha(x.read_bytes()) for x in p.rglob('*') if
 assert 'AI_LOCALIZATION.md' in assets and 'AI_LOCALIZATION.md.meta' in assets
 ids=re.findall(r'new\s+HubModule\(\s*"([a-z0-9_-]+)"',source)
 assert ids and len(ids)==len(set(ids))==len(re.findall(r'new\s+HubModule\(',source)), 'Use unique literal module IDs'
-assert set(ids)=={f.name.split('.')[0] for f in (p/'Editor/Data').glob('*.zh-Hans.json')}
+remote={m['id']:m for m,_ in prepare()}
+local={f.name.removesuffix('.zh-Hans.json') for f in (p/'Editor/Data').glob('*.zh-Hans.json')}
+assert local.isdisjoint(remote) and set(ids)==local.union(remote)
+assert not any(f'Editor/Data/{key}.zh-Hans.json' in f for f in assets for key in remote)
+feed=(p/'Editor/Core/PatchFeed.cs').read_text(encoding='utf-8')
+for name,info in remote.items():
+    assert f'case "{name}":' in feed
+    if info['version']=='1.0.0':
+        assert info['sha256'] in feed and f'bytes={info["bytes"]}' in feed
+    print(name,'online',info['version'])
 required={
     'ma':'components menus literals uiLiterals controls',
     'vrcfury':'titles enumEntries patterns choiceSets componentTitles',
     'vrcsdk':'accountEntries componentEnums componentTitles dialogs componentMenus panelEntries panelTemplates panelFragments worldEntries'
 }
-for name in ids:
+for name in sorted(local):
     raw=(p/f'Editor/Data/{name}.zh-Hans.json').read_bytes()
     assert 10<=len(raw)<=4*1024*1024,name
     data=json.loads(raw)
@@ -100,7 +110,8 @@ with tarfile.open(unitypackage) as t:
     print('Importable Unity package entries:',len(paths))
     assert paths['187019cc407d5ba79fb07b7d15fbfed0']==prefix+'/Editor/LgcChina.LocalizationHub.asmdef'
     assert prefix+'/AI_LOCALIZATION.md' in paths.values()
-    assert all(prefix+'/Editor/Data/'+name+'.zh-Hans.json' in paths.values() for name in ids)
+    assert all(prefix+'/Editor/Data/'+name+'.zh-Hans.json' in paths.values() for name in local)
+    assert not any(prefix+'/Editor/Data/'+name+'.zh-Hans.json' in paths.values() for name in remote)
 (out/'package.json').write_bytes((p/'package.json').read_bytes())
 (out/'SHA256SUMS.txt').write_text(''.join(f'{sha(f.read_bytes())}  {f.name}\n' for f in [pkg,unitypackage]),encoding='utf-8',newline='\n')
 for f in [pkg,unitypackage]:print(f.name,f.stat().st_size,sha(f.read_bytes()))
