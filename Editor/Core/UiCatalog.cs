@@ -63,6 +63,12 @@ namespace LgcChina.LocalizationHub
             var entries=next.Select(p=>new Entry{key=p.Key,value=p.Value}).ToArray();
             return Encoding.UTF8.GetBytes(JsonUtility.ToJson(new Data{entries=entries},true));
         }
+        internal static byte[] WordsOnly(byte[] source)
+        {
+            var pairs=Parse(source);
+            var entries=pairs.Select(p=>new Entry{key=p.Key,value=p.Value}).ToArray();
+            return Encoding.UTF8.GetBytes(JsonUtility.ToJson(new Data{entries=entries},true));
+        }
         internal void Read()
         {
             var next=Parse(File.ReadAllBytes(HubStorage.FileFor(id)));

@@ -1,7 +1,5 @@
 using System;
-using System.Collections.Generic;
 using System.IO;
-using System.Linq;
 using System.Text;
 using System.Text.RegularExpressions;
 using UnityEditor;
@@ -14,6 +12,7 @@ namespace LgcChina.LocalizationHub
     internal sealed class PatchInfo
     {
         public string id, version, minHub, sha256;
+        public string adapter=null, name=null, kind=null, description=null, package=null;
         public int bytes;
         internal const int MaxBytes=4*1024*1024;
         private static Version Parse(string s)
@@ -45,15 +44,12 @@ namespace LgcChina.LocalizationHub
         public string data;
     }
 
-    // Only registered adapters can receive a dictionary. The feed does not supply
-    // URLs, executable code, types, file paths or method names.
+    // Both registered and data-driven packages use a fixed origin and content-addressed paths.
     internal static class PatchFeed
     {
         private const string Origin="https://raw.githubusercontent.com/LgcChina/LGC_LocalizationHub/";
         private const string Channel=Origin+"patches/";
         private const string Initial=Origin+"c5c5065f7dab2af41509be6cfb9f56965063a728/Editor/Data/";
-        private const int IndexLimit=96*1024;
-        [Serializable] private sealed class Index { public int schema=0; public PatchInfo[] patches=null; }
         internal static PatchInfo Seed(string id)
         {
             // The starting dictionaries are also reachable before the first feed publication.
@@ -66,35 +62,28 @@ namespace LgcChina.LocalizationHub
                 default: throw new InvalidDataException("未配置在线补丁。");
             }
         }
+        private static string previewRoot;
+        internal static bool Previewing=>previewRoot!=null;
         internal static string ApplyIndex(byte[] data)
         {
-            if(data==null || data.Length==0 || data.Length>IndexLimit)
-                throw new InvalidDataException("索引为空或过大。");
-            var index=JsonUtility.FromJson<Index>(new UTF8Encoding(false,true).GetString(data).TrimStart('\uFEFF'));
-            if(index==null || index.schema!=1 || index.patches==null || index.patches.Length>256)
-                throw new InvalidDataException("不支持的补丁索引。");
-            var updates=new Dictionary<HubModule,PatchInfo>();
-            var seen=new HashSet<string>(StringComparer.Ordinal);
-            int incompatible=0;
-            foreach(var p in index.patches)
-            {
-                if(p==null || !seen.Add(p.id)) throw new InvalidDataException("索引包含空项或重复模块。");
-                var m=LocalizationTool.All.FirstOrDefault(x=>x.Online && x.Id==p.id);
-                if(m==null) continue;
-                if(!p.Compatible(m.Id)) { incompatible++; continue; }
-                var order=new Version(p.version).CompareTo(new Version(m.Available.version));
-                if(order==0 && (p.sha256!=m.Available.sha256 || p.bytes!=m.Available.bytes))
-                    throw new InvalidDataException(m.Name+" 同版本校验值不同，已拒绝本次索引。");
-                if(order>=0) updates.Add(m,p);
-            }
-            if(LocalizationTool.All.Any(m=>m.Online && !seen.Contains(m.Id)))
-                throw new InvalidDataException("索引缺少当前版本所需的补丁。");
-            foreach(var item in updates) item.Key.Available=item.Value;
-            var count=LocalizationTool.All.Count(m=>m.HasUpdate);
-            return (count==0 ? "已检查在线词典，暂无可用更新。" : count+" 个词典可更新或合并。")+
-                (incompatible==0 ? "" : " 另有 "+incompatible+" 个补丁需要更新汉化中心。");
+            var message=OnlineCatalog.Apply(data,true);
+            previewRoot=null;
+            return message;
         }
-
+        internal static void Preview(string path)
+        {
+            if(Busy) return;
+            try
+            {
+                if(new FileInfo(path).Length>OnlineCatalog.Limit) throw new InvalidDataException("目录过大。");
+                var folder=Path.GetDirectoryName(Path.GetFullPath(path));
+                Message="本地预览 · "+OnlineCatalog.Apply(File.ReadAllBytes(path),false,true);
+                previewRoot=folder;
+                Failed=false;
+                UnityEditorInternal.InternalEditorUtility.RepaintAllViews();
+            }
+            catch(Exception ex) { Fail(ex); }
+        }
         private static UnityWebRequest request;
         private static bool retried;
         private static PatchInfo downloading;
@@ -110,9 +99,16 @@ namespace LgcChina.LocalizationHub
         }
         internal static void Download(HubModule module)
         {
-            if(Busy || !module.Online || module.Conflict) return;
+            if(Busy || !module.CanDownload || module.Conflict) return;
             var info=module.Available;
             if(!info.Compatible(module.Id)) throw new InvalidDataException("请先升级汉化中心。");
+            if(Previewing)
+            {
+                var path=Path.Combine(previewRoot,module.Id,info.sha256+".json");
+                if(new FileInfo(path).Length!=info.bytes) throw new InvalidDataException("本地预览文件长度不符。");
+                module.InstallOnline(info,File.ReadAllBytes(path));
+                return;
+            }
             var url=(module.Id=="bakery" || module.Id=="mochie") && info.sha256==Seed(module.Id).sha256 ? Initial+module.Id+".zh-Hans.json"
                 : Channel+module.Id+"/"+info.sha256+".json";
             Start(module,url);
@@ -142,7 +138,7 @@ namespace LgcChina.LocalizationHub
         {
             try
             {
-                int max=downloading?.bytes??IndexLimit;
+                int max=downloading?.bytes??OnlineCatalog.Limit;
                 if(request.result!=UnityWebRequest.Result.ProtocolError && request.downloadedBytes>(ulong)max)
                     throw new InvalidDataException("文件超出预期大小。");
                 if(!request.isDone) return;
@@ -172,7 +168,7 @@ namespace LgcChina.LocalizationHub
             if(Pending==null)
             {
                 Failed=true;
-                Message="无法更新索引，仍可使用已有版本。"+error;
+                Message="无法刷新补丁，仍可使用已有版本。"+error;
             }
             else Pending.Error="下载或安装失败。"+error+" 可在详情导入配套的离线 JSON。";
         }

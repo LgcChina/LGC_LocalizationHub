@@ -10,9 +10,9 @@ namespace LgcChina.LocalizationHub
     [InitializeOnLoad]
     internal static class LocalizationTool
     {
-        internal const string Version="0.4.0";
+        internal const string Version="0.5.0";
         internal const string PackageName="com.lgcchina.localization-hub";
-        internal static readonly HubModule[] All =
+        internal static readonly HubModule[] Registered =
         {
             new HubModule("mochie","Mochie Shaders","着色器","材质面板、下拉选项、悬停提示、深度光源与水体烘焙界面","com.mochie.shaders",
                 MochieAdapter.Start,MochieAdapter.Stop,MochieAdapter.Catalog.Read,()=>MochieAdapter.IsApplied,()=>MochieAdapter.Status,()=>MochieAdapter.Details,
@@ -30,11 +30,18 @@ namespace LgcChina.LocalizationHub
                 SDK.Initialize,SDK.SetOff,()=>VrcSdk.TranslationCatalog.Load(true),()=>SDK.IsApplied,()=>SDK.Status,()=>SDK.Details,
                 ()=>SDK.TitleTranslationEnabled,SDK.ToggleTitleTranslations)
         };
+        internal static HubModule[] All=Registered;
         static LocalizationTool()
         {
-            EditorApplication.delayCall+=Detect;
+            EditorApplication.delayCall+=Initialize;
             AssemblyReloadEvents.beforeAssemblyReload+=Restore;
             EditorApplication.quitting+=Restore;
+        }
+        private static void Initialize()
+        {
+            try { OnlineCatalog.Restore(); }
+            catch(Exception ex) { Debug.LogWarning("[LGC 汉化中心] 读取目录失败，请刷新补丁。"+ex.Message); }
+            Detect();
         }
         internal static void Detect()
         {

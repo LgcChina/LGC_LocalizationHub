@@ -27,8 +27,10 @@ namespace LgcChina.LocalizationHub
         private readonly HashSet<string> enumTypes;
         private readonly HashSet<string> enumFields;
         private const BindingFlags Declared=BindingFlags.Instance|BindingFlags.Static|BindingFlags.Public|BindingFlags.NonPublic|BindingFlags.DeclaredOnly;
-        internal ScopedImGui(string id,UiCatalog catalog,string[] enumTypes=null,string[] enumFields=null)
+        private readonly bool online;
+        internal ScopedImGui(string id,UiCatalog catalog,string[] enumTypes=null,string[] enumFields=null,bool online=false)
         {
+            this.online=online;
             this.id=id;
             this.catalog=catalog;
             this.enumTypes=new HashSet<string>(enumTypes??Array.Empty<string>());
@@ -79,6 +81,11 @@ namespace LgcChina.LocalizationHub
                 }
                 notes.Add(key+" 已跳过。"+ex.GetBaseException().Message);
             }
+            finally
+            {
+                if(sites.Count==0 && Active.TryGetValue(id,out var owner) && owner==this)
+                    Active.Remove(id);
+            }
         }
 
         private static MethodInfo Helper(string name)=>typeof(ScopedImGui).GetMethod(name,Declared);
@@ -128,9 +135,15 @@ namespace LgcChina.LocalizationHub
             int count=0;
             foreach(var op in instructions)
             {
-                if(op.opcode!=OpCodes.Call || !(op.operand is MethodInfo call) || !call.IsStatic ||
+                if(!(op.operand is MethodInfo call)) { result.Add(op); continue; }
+                var material=ui.online && call.DeclaringType==typeof(MaterialEditor) && !call.IsStatic &&
+                    (op.opcode==OpCodes.Callvirt || op.opcode==OpCodes.Call) &&
+                    (call.Name=="ShaderProperty" || call.Name=="TexturePropertySingleLine" ||
+                     call.Name=="TextureProperty" || call.Name=="ColorProperty" || call.Name=="FloatProperty" ||
+                     call.Name=="VectorProperty" || call.Name=="RangeProperty" || call.Name=="TexturePropertyTwoLines");
+                if(!material && (op.opcode!=OpCodes.Call || !call.IsStatic ||
                    (call.DeclaringType!=typeof(GUI)&&call.DeclaringType!=typeof(GUILayout)&&call.DeclaringType!=typeof(EditorGUI)&&
-                    call.DeclaringType!=typeof(EditorGUILayout)&&call.DeclaringType!=typeof(EditorUtility)))
+                    call.DeclaringType!=typeof(EditorGUILayout)&&(ui.online||call.DeclaringType!=typeof(EditorUtility)))))
                 { result.Add(op); continue; }
                 var args=call.GetParameters();
                 var types=args.Select(x=>x.ParameterType).ToArray();
@@ -142,7 +155,8 @@ namespace LgcChina.LocalizationHub
                     count++;
                     continue;
                 }
-                var slots=args.Select(a=>DisplaySlot(call,a)).ToArray();
+                var slots=args.Select(a=>material && a.ParameterType==typeof(GUIContent) ?
+                    Helper(nameof(Content)) : DisplaySlot(call,a)).ToArray();
                 int first=Array.FindIndex(slots,m=>m!=null);
                 if(first<0||types.Any(t=>t.IsByRef||t.IsPointer)) { result.Add(op); continue; }
                 // Preserve evaluation order. Reuse typed locals for trailing arguments, including styles and layout options.

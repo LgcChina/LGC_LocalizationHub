@@ -32,10 +32,15 @@ ids=re.findall(r'new\s+HubModule\(\s*"([a-z0-9_-]+)"',source)
 assert ids and len(ids)==len(set(ids))==len(re.findall(r'new\s+HubModule\(',source)), 'Use unique literal module IDs'
 remote={m['id']:m for m,_ in prepare()}
 local={f.name.removesuffix('.zh-Hans.json') for f in (p/'Editor/Data').glob('*.zh-Hans.json')}
-assert local.isdisjoint(remote) and set(ids)==local.union(remote)
+native={k for k,item in remote.items() if 'adapter' not in item}
+assert local.isdisjoint(remote) and set(ids)==local.union(native)
 assert not any(f'Editor/Data/{key}.zh-Hans.json' in f for f in assets for key in remote)
 feed=(p/'Editor/Core/PatchFeed.cs').read_text(encoding='utf-8')
 for name,info in remote.items():
+    if name not in native:
+        assert name not in ids and info['adapter']=='ui-v1'
+        print(name,'data only',info['version'])
+        continue
     assert f'case "{name}":' in feed
     if info['version']=='1.0.0':
         assert info['sha256'] in feed and f'bytes={info["bytes"]}' in feed

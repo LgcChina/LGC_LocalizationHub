@@ -1,8 +1,8 @@
 {
   "name": "com.lgcchina.localization-hub",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "displayName": "LGC 汉化中心",
-  "description": "在线安装 Mochie 和 Bakery 中文词典，内置 Modular Avatar、VRCFury、VRChat SDK 简体中文补丁。目标插件由用户另行安装。",
+  "description": "刷新获取通用在线补丁，支持 Mochie 和 Bakery 按需下载，内置 Modular Avatar、VRCFury、VRChat SDK 简体中文补丁。目标插件由用户另行安装。",
   "unity": "2022.3",
   "author": {
     "name": "LgcChina",
@@ -13,7 +13,7 @@
   "vpmDependencies": {
     "com.vrchat.base": "*"
   },
-  "url": "https://github.com/LgcChina/LGC_LocalizationHub/releases/download/v0.4.0/com.lgcchina.localization-hub-0.4.0.zip",
+  "url": "https://github.com/LgcChina/LGC_LocalizationHub/releases/download/v0.5.0/com.lgcchina.localization-hub-0.5.0.zip",
   "repo": "https://lgcchina.github.io/LGC-VRC-Packages/index.json",
   "documentationUrl": "https://github.com/LgcChina/LGC_LocalizationHub#readme",
   "changelogUrl": "https://github.com/LgcChina/LGC_LocalizationHub/blob/main/CHANGELOG.md",
