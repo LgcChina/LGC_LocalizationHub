@@ -1,0 +1,4740 @@
+{
+  "entries": [
+    {
+      "key": "\n\nPlease note that names are not removed from this list, so it does not reflect any individual user's current patreon subscription status.",
+      "value": "\n\n请注意，姓名不会从此列表中删除，因此它不会反映任何个人用户当前的 patreon 订阅状态​​。"
+    },
+    {
+      "key": " MOBILE",
+      "value": " 移动版"
+    },
+    {
+      "key": "1024",
+      "value": "1024"
+    },
+    {
+      "key": "2048",
+      "value": "2048"
+    },
+    {
+      "key": "256",
+      "value": "256"
+    },
+    {
+      "key": "2D:\nDefault base color texture.\n\nCubemap:\nUses a cubemap for the base color. Looks neat when combined with shading.\n\nCombined:\nUses both a cubemap and 2D texture for the base color, interpolating between them via mask or slider value.",
+      "value": "2D：\n默认的基础颜色贴图。\n\n立方体贴图：\n使用立方体贴图作为基础颜色，与阴影结合时效果很好。\n\n混合：\n同时使用立方体贴图和 2D 贴图作为基础颜色，通过遮罩或滑块值在两者之间插值。"
+    },
+    {
+      "key": "512",
+      "value": "512"
+    },
+    {
+      "key": "A map of where the water's been, which Standard and Splat Mapping materials with Wetness on read to stay wet for a while after it's covered them. It updates itself every frame from the waves, with no script needed. It covers the surfaces that picked this water, within the water near the shore on Water Pro with a baked Shoreline Map and the whole water otherwise, so update it after moving or resizing the water or those surfaces. PC only, it's left out of builds for mobile platforms like Quest.",
+      "value": "记录水曾经覆盖的位置。启用湿润度的 Standard 和 Splat Mapping 材质会读取此贴图，在水退去后保持一段时间的湿润。贴图随波浪逐帧自动更新，无需脚本。使用已烘焙海岸线贴图的 Water Pro 时，仅覆盖近岸水域，否则覆盖整个水体。移动或缩放水体及关联表面后，请更新贴图。仅支持 PC，构建 Quest 等移动平台版本时会略过。"
+    },
+    {
+      "key": "A rim lighting effect calculated based on the light in the scene and the roughness of the surface.",
+      "value": "根据场景中的光线和表面粗糙度计算的边缘照明效果。"
+    },
+    {
+      "key": "A second foam texture, for the lace between the strands. Where both show, the brighter one wins.",
+      "value": "第二张泡沫纹理，用于填充条纹之间的网状细节。两张纹理重叠时取较亮的一张。"
+    },
+    {
+      "key": "A texture array of displacement frames, added on top of the waves. Red moves the surface along the texture's x, green along its y and blue up, each from 0.5.",
+      "value": "叠加在波浪上的位移序列帧纹理数组。红色和绿色通道分别控制沿纹理 X、Y 方向的位移，蓝色通道控制向上位移。各通道均以 0.5 为零位移。"
+    },
+    {
+      "key": "A texture array of normal maps, one frame per slice.",
+      "value": "法线贴图数组，每个切片对应一帧。"
+    },
+    {
+      "key": "ACES",
+      "value": "ACES"
+    },
+    {
+      "key": "AVPro Video",
+      "value": "AVPro Video"
+    },
+    {
+      "key": "Above",
+      "value": "上方"
+    },
+    {
+      "key": "Absorption",
+      "value": "吸收"
+    },
+    {
+      "key": "Add",
+      "value": "相加"
+    },
+    {
+      "key": "Additive",
+      "value": "加法混合"
+    },
+    {
+      "key": "Additive Intensity",
+      "value": "附加光照强度"
+    },
+    {
+      "key": "Additive Volumes",
+      "value": "附加光照体积"
+    },
+    {
+      "key": "Adds a highlight from the directional lightmap's main light direction. Needs a directional lightmap: Bakery SH, RNM or MonoSH, or Unity's Directional mode.",
+      "value": "根据方向性光照贴图的主光照方向添加高光。需要使用 Bakery 的 SH、RNM、MonoSH 或 Unity 的 Directional 模式烘焙光照贴图。"
+    },
+    {
+      "key": "Adds extra color value after all lighting calculations to simulate an emissive effect.",
+      "value": "在所有照明计算之后添加额外的颜色值以模拟自发光效果。"
+    },
+    {
+      "key": "Adds extra shading to simulate contact shadows in crevices or corners where less light reaches (think how the DVD logo almost never perfectly bounces into the corner of the screen). Darker values will add darker shading.",
+      "value": "增加额外阴影，以模拟光线较少的缝隙或角落中的接触阴影（就像 DVD 播放器的标志几乎不会刚好弹到屏幕角落）。较暗的值会产生更深的阴影。"
+    },
+    {
+      "key": "Adds variation to the height of waves.",
+      "value": "增加波浪高度的变化。"
+    },
+    {
+      "key": "Adjustment Distance",
+      "value": "调整距离"
+    },
+    {
+      "key": "Age Threshold",
+      "value": "年龄阈值"
+    },
+    {
+      "key": "Alpha",
+      "value": "透明度"
+    },
+    {
+      "key": "Alpha Channel",
+      "value": "Alpha 通道"
+    },
+    {
+      "key": "Alpha Cutoff",
+      "value": "Alpha 阈值"
+    },
+    {
+      "key": "Alpha Mask",
+      "value": "Alpha 遮罩"
+    },
+    {
+      "key": "Alpha Source",
+      "value": "Alpha 来源"
+    },
+    {
+      "key": "Alpha Strength",
+      "value": "Alpha 强度"
+    },
+    {
+      "key": "Always",
+      "value": "始终通过"
+    },
+    {
+      "key": "Amplitude",
+      "value": "振幅"
+    },
+    {
+      "key": "Angle Mask",
+      "value": "角度遮罩"
+    },
+    {
+      "key": "Angle Mask Blend",
+      "value": "角度遮罩混合"
+    },
+    {
+      "key": "Angle Threshold",
+      "value": "角度阈值"
+    },
+    {
+      "key": "Animated Rotation",
+      "value": "动画旋转"
+    },
+    {
+      "key": "Aniso Blend Mask",
+      "value": "各向异性混合遮罩"
+    },
+    {
+      "key": "Aniso Steps",
+      "value": "各向异性步数"
+    },
+    {
+      "key": "Aniso Strength",
+      "value": "各向异性强度"
+    },
+    {
+      "key": "Anisotropic",
+      "value": "各向异性"
+    },
+    {
+      "key": "Antialiasing",
+      "value": "抗锯齿"
+    },
+    {
+      "key": "Applies ambient occlusion shading to direct lighting.",
+      "value": "将环境光遮蔽着色应用于直接照明。"
+    },
+    {
+      "key": "Applies ambient occlusion to indirect ambient lighting.",
+      "value": "将环境光遮蔽应用于间接环境照明。"
+    },
+    {
+      "key": "Applies lighting brightness and shadows to the outline. This will also enable light reactivity with the outline emission.",
+      "value": "将照明亮度和阴影应用到描边。这也将实现与描边自发光的光反应。"
+    },
+    {
+      "key": "Applies realtime and light probe lighting to the base color. Does not support baked lightmaps.",
+      "value": "将实时和光照探针照明应用于基础颜色。不支持烘焙光照贴图。"
+    },
+    {
+      "key": "Applies settings from the emission tab to the outline. This will only apply the emission colorpicker tint, however if Base Color Tint is also checked, the emission map will be applied as well.",
+      "value": "将自发光选项卡中的设置应用到描边。这将仅应用自发光颜色选择器色调，但是如果还选中了基础颜色色调，则也将应用自发光贴图。"
+    },
+    {
+      "key": "Applies spherical harmonic shading based on ambient light data, gives a more standard-like appearance.",
+      "value": "应用基于环境光数据的球面谐波着色，提供更标准的外观。"
+    },
+    {
+      "key": "Apply",
+      "value": "应用"
+    },
+    {
+      "key": "Apply Audio Link to the meta pass. Enable if you're using realtime GI, otherwise keep disabled.",
+      "value": "将 Audio Link 应用于元通道。如果您使用实时 GI，则启用，否则保持禁用。"
+    },
+    {
+      "key": "Apply Emission",
+      "value": "应用自发光"
+    },
+    {
+      "key": "Apply Flow Mapping",
+      "value": "应用流动映射"
+    },
+    {
+      "key": "Apply Height Mapping",
+      "value": "应用高度映射"
+    },
+    {
+      "key": "Apply Lighting",
+      "value": "应用光照"
+    },
+    {
+      "key": "Apply Lightmaps to",
+      "value": "光照贴图应用目标"
+    },
+    {
+      "key": "Apply Shading",
+      "value": "应用着色"
+    },
+    {
+      "key": "Apply Specular Occlusion",
+      "value": "应用高光遮蔽"
+    },
+    {
+      "key": "Apply Wireframe",
+      "value": "应用线框"
+    },
+    {
+      "key": "Apply preset property values that visually match Standard shader.",
+      "value": "应用在视觉上与标准着色器匹配的预设属性值。"
+    },
+    {
+      "key": "Apply the vertex stream layout to all Particle Systems using this mat",
+      "value": "将顶点流布局应用到使用此材质的所有粒子系统"
+    },
+    {
+      "key": "Apply to Backfaces",
+      "value": "应用于背面"
+    },
+    {
+      "key": "Apply to Material '",
+      "value": "应用于材质 '"
+    },
+    {
+      "key": "AreaLit",
+      "value": "AreaLit"
+    },
+    {
+      "key": "Audio Link",
+      "value": "Audio Link"
+    },
+    {
+      "key": "Audio Link Meta Pass",
+      "value": "Audio Link 元通道"
+    },
+    {
+      "key": "Audio Link Strength",
+      "value": "Audio Link 强度"
+    },
+    {
+      "key": "Audio link integration. For more info check out https://github.com/llealloo/vrc-udon-audio-link.",
+      "value": "Audio Link 集成。更多信息请访问 https://github.com/llealloo/vrc-udon-audio-link。"
+    },
+    {
+      "key": "Auto Bake",
+      "value": "自动烘焙"
+    },
+    {
+      "key": "Auto Hue Shift",
+      "value": "自动色调偏移"
+    },
+    {
+      "key": "Auto Rotate",
+      "value": "自动旋转"
+    },
+    {
+      "key": "Auto Shift",
+      "value": "自动偏移"
+    },
+    {
+      "key": "Automatic",
+      "value": "自动"
+    },
+    {
+      "key": "Automatically generates normals for the foam based on the grayscale value of the foam texture.",
+      "value": "根据泡沫贴图的灰度值自动生成泡沫的法线。"
+    },
+    {
+      "key": "Automatically shifts the hue over time based on the speed parameter.",
+      "value": "根据速度参数随时间自动改变色调。"
+    },
+    {
+      "key": "Axis",
+      "value": "轴"
+    },
+    {
+      "key": "Back",
+      "value": "背面"
+    },
+    {
+      "key": "Background Color",
+      "value": "背景颜色"
+    },
+    {
+      "key": "Background Cubemap",
+      "value": "背景立方体贴图"
+    },
+    {
+      "key": "Background Tint",
+      "value": "背景色调"
+    },
+    {
+      "key": "Backlit",
+      "value": "背光"
+    },
+    {
+      "key": "Bake",
+      "value": "烘焙"
+    },
+    {
+      "key": "Baked",
+      "value": "已烘焙"
+    },
+    {
+      "key": "Baked Light",
+      "value": "烘焙光照"
+    },
+    {
+      "key": "Baked Maps",
+      "value": "烘焙贴图"
+    },
+    {
+      "key": "Bakery Mode",
+      "value": "Bakery 模式"
+    },
+    {
+      "key": "Bakery Specular Highlights",
+      "value": "Bakery 高光"
+    },
+    {
+      "key": "Bakes this water's maps.",
+      "value": "烘焙当前水体的贴图。"
+    },
+    {
+      "key": "Band",
+      "value": "色带"
+    },
+    {
+      "key": "Bar Thickness",
+      "value": "条形厚度"
+    },
+    {
+      "key": "Bar Width",
+      "value": "条形宽度"
+    },
+    {
+      "key": "Base",
+      "value": "基础"
+    },
+    {
+      "key": "Base Color",
+      "value": "基础颜色"
+    },
+    {
+      "key": "Base Color (Mirror)",
+      "value": "基础颜色（镜像）"
+    },
+    {
+      "key": "Base Color 2",
+      "value": "基础颜色 2"
+    },
+    {
+      "key": "Base Color Alpha",
+      "value": "基础颜色的 Alpha"
+    },
+    {
+      "key": "Base Color Alpha:\nUses the alpha channel of the base color texture to determine opacity.\n\nAlpha Mask:\nUses a separate alpha mask texture to determine opacity.",
+      "value": "基础颜色 Alpha：\n使用基础颜色贴图的 Alpha 通道来确定不透明度。\n\nAlpha 遮罩：\n使用单独的 Alpha 遮罩贴图来确定不透明度。"
+    },
+    {
+      "key": "Base Color Dissolve",
+      "value": "基础颜色溶解"
+    },
+    {
+      "key": "Base Color Dissolve ",
+      "value": "基础颜色溶解 "
+    },
+    {
+      "key": "Base Color Tint",
+      "value": "基础颜色色调"
+    },
+    {
+      "key": "Base Cubemap",
+      "value": "基础立方体贴图"
+    },
+    {
+      "key": "Base Layer",
+      "value": "基础层"
+    },
+    {
+      "key": "Base Line Opacity",
+      "value": "基线不透明度"
+    },
+    {
+      "key": "Base Line Tint",
+      "value": "基线色调"
+    },
+    {
+      "key": "Base Strength",
+      "value": "基础强度"
+    },
+    {
+      "key": "Basic Rim",
+      "value": "基础边缘光"
+    },
+    {
+      "key": "Bass",
+      "value": "低频"
+    },
+    {
+      "key": "Bends the view through the underside like real water. Everything above gets squeezed into a circle overhead, and past its edge the surface reflects the water instead, in the Depth Tint, darkest just outside the window.",
+      "value": "模拟在水下仰望水面的折射。水面上方的景物压缩在头顶的圆形窗口内。窗口外的水面反射水体，呈现深度染色的颜色，紧贴窗口外缘处最暗。"
+    },
+    {
+      "key": "Bends wave crests with low frequency noise to break up repeating patterns.",
+      "value": "使用低频噪波弯曲波峰以打破重复模式。"
+    },
+    {
+      "key": "Bent Refraction",
+      "value": "弯曲折射"
+    },
+    {
+      "key": "Bias",
+      "value": "偏移"
+    },
+    {
+      "key": "Bicubic Lightmap Sampling",
+      "value": "双三次光照贴图采样"
+    },
+    {
+      "key": "Bicubic Sampling",
+      "value": "双三次采样"
+    },
+    {
+      "key": "Black areas will be exempt from the gradient masking.",
+      "value": "黑色区域将不受渐变遮罩的影响。"
+    },
+    {
+      "key": "Blend",
+      "value": "混合"
+    },
+    {
+      "key": "Blend Distance",
+      "value": "混合距离"
+    },
+    {
+      "key": "Blend Noise",
+      "value": "混合噪波"
+    },
+    {
+      "key": "Blend Noise Scale",
+      "value": "混合噪波缩放"
+    },
+    {
+      "key": "Blend Noise Source",
+      "value": "混合噪波源"
+    },
+    {
+      "key": "Blend Threshold",
+      "value": "混合阈值"
+    },
+    {
+      "key": "Blend modes other than opaque and alpha use the global falloff to fade out the entire material. This is because these blend modes change screen values by default and need to falloff based on something, even when no effects are enabled.",
+      "value": "除不透明和 Alpha 之外的混合模式使用全局衰减来淡出整个材质。这是因为这些混合模式默认会更改屏幕值，并且需要根据某些内容进行衰减，即使没有启用任何效果也是如此。"
+    },
+    {
+      "key": "Blending",
+      "value": "混合"
+    },
+    {
+      "key": "Blending Mode",
+      "value": "混合模式"
+    },
+    {
+      "key": "Blue",
+      "value": "蓝"
+    },
+    {
+      "key": "Blue Channel",
+      "value": "蓝色通道"
+    },
+    {
+      "key": "Blue Inversion",
+      "value": "蓝色反转"
+    },
+    {
+      "key": "Blue Saturation",
+      "value": "蓝色饱和度"
+    },
+    {
+      "key": "Blur",
+      "value": "模糊"
+    },
+    {
+      "key": "Blur ",
+      "value": "模糊 "
+    },
+    {
+      "key": "Blur Samples",
+      "value": "模糊采样数"
+    },
+    {
+      "key": "Blur Strength",
+      "value": "模糊强度"
+    },
+    {
+      "key": "Boost Multiplier",
+      "value": "增强倍率"
+    },
+    {
+      "key": "Boost Threshold",
+      "value": "增强阈值"
+    },
+    {
+      "key": "Border",
+      "value": "边框"
+    },
+    {
+      "key": "Both",
+      "value": "两者"
+    },
+    {
+      "key": "Box",
+      "value": "立方体"
+    },
+    {
+      "key": "Box Offset",
+      "value": "框偏移"
+    },
+    {
+      "key": "Box Size",
+      "value": "框尺寸"
+    },
+    {
+      "key": "Breaking Depth",
+      "value": "碎浪深度"
+    },
+    {
+      "key": "Breaking Foam",
+      "value": "碎浪泡沫"
+    },
+    {
+      "key": "Brightness",
+      "value": "亮度"
+    },
+    {
+      "key": "Brightness Cap",
+      "value": "亮度上限"
+    },
+    {
+      "key": "By default the matcap will use the normal maps in the textures tab, but this can be used to overwrite them (or mix using the option below).",
+      "value": "默认情况下，matcap 将使用贴图选项卡中的法线贴图，但这可以用于覆盖它们（或使用下面的选项进行混合）。"
+    },
+    {
+      "key": "Calms the waves where the chosen channel is dark.",
+      "value": "所选通道越暗，该处的波浪越平静。"
+    },
+    {
+      "key": "Camera Only",
+      "value": "仅相机可见"
+    },
+    {
+      "key": "Cancel",
+      "value": "取消"
+    },
+    {
+      "key": "Caustics",
+      "value": "焦散"
+    },
+    {
+      "key": "Caustics Flipbook",
+      "value": "焦散序列帧"
+    },
+    {
+      "key": "Caustics Texture",
+      "value": "焦散贴图"
+    },
+    {
+      "key": "Channel",
+      "value": "通道"
+    },
+    {
+      "key": "Cheap approximated ACES tonemapping.",
+      "value": "低开销的 ACES 近似色调映射。"
+    },
+    {
+      "key": "Chromatic Aberration",
+      "value": "色差"
+    },
+    {
+      "key": "Clamp Additive",
+      "value": "限制附加光照"
+    },
+    {
+      "key": "Clamp Direction",
+      "value": "限制方向"
+    },
+    {
+      "key": "Clamp Offset Direction",
+      "value": "限制偏移方向"
+    },
+    {
+      "key": "Clamps the brightness of each individual point/spot light affecting the material. This is not an overall brightness clamp, meaning if you have two lights, each will be clamped to the specified value, then added together for the total brightness.",
+      "value": "限制影响材质的每个点/聚光灯的亮度。这不是整体亮度限制，这意味着如果您有两个灯，每个灯都会被限制为指定值，然后加在一起以获得总亮度。"
+    },
+    {
+      "key": "Clear",
+      "value": "清除"
+    },
+    {
+      "key": "Clearcoat Mode",
+      "value": "清漆模式"
+    },
+    {
+      "key": "Clip Edge",
+      "value": "裁切边缘"
+    },
+    {
+      "key": "Clip Position",
+      "value": "裁剪位置"
+    },
+    {
+      "key": "Clips a small border around the edge of the flipbook to remove lines from the edge fo the frame. Most obvious when the flipbook is scrolling.",
+      "value": "裁掉序列帧贴图边缘的一小圈区域，以移除帧边缘的线条。序列帧滚动时最明显。"
+    },
+    {
+      "key": "Clips pixels closer to the camera than the specified range.",
+      "value": "剪辑距离相机比指定范围更近的像素。"
+    },
+    {
+      "key": "Clock Hand",
+      "value": "时钟指针"
+    },
+    {
+      "key": "Clone 1",
+      "value": "克隆 1"
+    },
+    {
+      "key": "Clone 2",
+      "value": "克隆 2"
+    },
+    {
+      "key": "Clone 3",
+      "value": "克隆 3"
+    },
+    {
+      "key": "Clone 4",
+      "value": "克隆 4"
+    },
+    {
+      "key": "Clone 5",
+      "value": "克隆 5"
+    },
+    {
+      "key": "Clone 6",
+      "value": "克隆 6"
+    },
+    {
+      "key": "Clone 7",
+      "value": "克隆 7"
+    },
+    {
+      "key": "Clone 8",
+      "value": "克隆 8"
+    },
+    {
+      "key": "Clones",
+      "value": "克隆"
+    },
+    {
+      "key": "Clones ",
+      "value": "克隆 "
+    },
+    {
+      "key": "Clones Only",
+      "value": "仅克隆"
+    },
+    {
+      "key": "Close",
+      "value": "关闭"
+    },
+    {
+      "key": "Coarse",
+      "value": "粗糙"
+    },
+    {
+      "key": "Collapse all foldout tabs.",
+      "value": "折叠所有可折叠区域。"
+    },
+    {
+      "key": "Color",
+      "value": "颜色"
+    },
+    {
+      "key": "Color Mask",
+      "value": "颜色遮罩"
+    },
+    {
+      "key": "Color Masking",
+      "value": "颜色遮罩"
+    },
+    {
+      "key": "Color Ramp",
+      "value": "颜色渐变"
+    },
+    {
+      "key": "Color Source",
+      "value": "颜色来源"
+    },
+    {
+      "key": "Columns (X)",
+      "value": "列（X）"
+    },
+    {
+      "key": "Columns / Rows",
+      "value": "列 / 行"
+    },
+    {
+      "key": "Combined",
+      "value": "合并"
+    },
+    {
+      "key": "Compare Function",
+      "value": "比较函数"
+    },
+    {
+      "key": "Contact Hardening",
+      "value": "接触硬化"
+    },
+    {
+      "key": "Contrast",
+      "value": "对比度"
+    },
+    {
+      "key": "Coordinates",
+      "value": "坐标"
+    },
+    {
+      "key": "Copy",
+      "value": "复制"
+    },
+    {
+      "key": "Create Normals",
+      "value": "创建法线"
+    },
+    {
+      "key": "Crest Foam",
+      "value": "浪尖泡沫"
+    },
+    {
+      "key": "Crossfade Mode",
+      "value": "交叉渐隐模式"
+    },
+    {
+      "key": "Crush",
+      "value": "压缩"
+    },
+    {
+      "key": "Cubemap",
+      "value": "立方体贴图"
+    },
+    {
+      "key": "Cubemap-based environment reflections from reflection probes.",
+      "value": "来自反射探针的基于立方体贴图的环境反射。"
+    },
+    {
+      "key": "Culling",
+      "value": "剔除"
+    },
+    {
+      "key": "Culling Range",
+      "value": "剔除范围"
+    },
+    {
+      "key": "Current",
+      "value": "当前值"
+    },
+    {
+      "key": "Curvature Filter",
+      "value": "曲率滤镜"
+    },
+    {
+      "key": "Custom LUT",
+      "value": "自定义 LUT"
+    },
+    {
+      "key": "Custom LUT for color grading.",
+      "value": "用于颜色分级的自定义 LUT。"
+    },
+    {
+      "key": "Cutoff",
+      "value": "裁剪阈值"
+    },
+    {
+      "key": "Cutout",
+      "value": "镂空"
+    },
+    {
+      "key": "Cutout Rim",
+      "value": "镂空边缘光"
+    },
+    {
+      "key": "Darkening",
+      "value": "暗化"
+    },
+    {
+      "key": "Darkens reflections inside shadowed areas of the material.",
+      "value": "使材质阴影区域内的反射变暗。"
+    },
+    {
+      "key": "Darkens reflections where the lightmap is darkest, like under a dock or deep inside a building. The water's highlights also fade out in the lightmap's shade. Opaque water without a lightmap uses the sun's realtime shadows instead.",
+      "value": "在光照贴图较暗的区域压暗反射，例如码头下方或建筑深处。水面高光也会在阴影中淡出。没有光照贴图的不透明水体改用太阳的实时阴影。"
+    },
+    {
+      "key": "Darkens these lights' reflections with the water's Specular Occlusion.",
+      "value": "使用水体的高光遮蔽来压暗这些光源的反射。"
+    },
+    {
+      "key": "Darker parts of the texture will reduce the masked effect, lighter parts will remain closer to base values.",
+      "value": "贴图的较暗部分将减少遮罩效果，较亮部分将保持更接近基值。"
+    },
+    {
+      "key": "Debug",
+      "value": "调试"
+    },
+    {
+      "key": "Debug Mode",
+      "value": "调试模式"
+    },
+    {
+      "key": "Debug View",
+      "value": "调试视图"
+    },
+    {
+      "key": "Decal Base Color",
+      "value": "贴花基础颜色"
+    },
+    {
+      "key": "Decal Mode",
+      "value": "贴花模式"
+    },
+    {
+      "key": "Decal Normal Map",
+      "value": "贴花法线贴图"
+    },
+    {
+      "key": "Decals",
+      "value": "贴花"
+    },
+    {
+      "key": "Decrement Saturate",
+      "value": "递减（饱和）"
+    },
+    {
+      "key": "Decrement Wrap",
+      "value": "递减（循环）"
+    },
+    {
+      "key": "DecrementSaturate",
+      "value": "递减（饱和）"
+    },
+    {
+      "key": "DecrementWrap",
+      "value": "递减（循环）"
+    },
+    {
+      "key": "Deep Fry",
+      "value": "高对比失真"
+    },
+    {
+      "key": "Default",
+      "value": "默认"
+    },
+    {
+      "key": "Default Textures",
+      "value": "默认贴图"
+    },
+    {
+      "key": "Deletes this water's baked maps.",
+      "value": "删除当前水体已烘焙的贴图文件。"
+    },
+    {
+      "key": "Density",
+      "value": "密度"
+    },
+    {
+      "key": "Depth",
+      "value": "深度"
+    },
+    {
+      "key": "Depth Aware",
+      "value": "深度感知"
+    },
+    {
+      "key": "Depth Aware Blur",
+      "value": "深度感知模糊"
+    },
+    {
+      "key": "Depth Aware Refraction Blur",
+      "value": "深度感知折射模糊"
+    },
+    {
+      "key": "Depth Buffer",
+      "value": "深度缓冲"
+    },
+    {
+      "key": "Depth Effects",
+      "value": "深度效果"
+    },
+    {
+      "key": "Depth Light",
+      "value": "深度光源（Depth Light）"
+    },
+    {
+      "key": "Depth Light prefab or Directional light with shadows enabled is required for the following features to work:",
+      "value": "要使用以下功能，请在场景中添加 Depth Light 预制件，或使用已开启阴影的平行光。"
+    },
+    {
+      "key": "Depth Light prefab or Directional light with shadows enabled is required for this shader to work",
+      "value": "此着色器需要场景中有 Depth Light 预制件，或一盏已开启阴影的平行光。"
+    },
+    {
+      "key": "Depth Tint",
+      "value": "深度染色"
+    },
+    {
+      "key": "Depth of Field",
+      "value": "景深"
+    },
+    {
+      "key": "Destination Blend Op",
+      "value": "目标混合操作"
+    },
+    {
+      "key": "Detail",
+      "value": "细节"
+    },
+    {
+      "key": "Detail Base Color",
+      "value": "细节基础颜色"
+    },
+    {
+      "key": "Detail Maps",
+      "value": "细节贴图"
+    },
+    {
+      "key": "Detail Mask",
+      "value": "细节遮罩"
+    },
+    {
+      "key": "Detail Metallic",
+      "value": "细节金属度"
+    },
+    {
+      "key": "Detail Normal Map",
+      "value": "细节法线贴图"
+    },
+    {
+      "key": "Detail Occlusion",
+      "value": "细节环境光遮蔽"
+    },
+    {
+      "key": "Detail Roughness",
+      "value": "细节粗糙度"
+    },
+    {
+      "key": "Detail Shadow Map",
+      "value": "细节阴影贴图"
+    },
+    {
+      "key": "Detail Smoothness",
+      "value": "细节平滑度"
+    },
+    {
+      "key": "Detail Textures",
+      "value": "细节贴图"
+    },
+    {
+      "key": "Detail Tint",
+      "value": "细节色调"
+    },
+    {
+      "key": "Detail Wrap/Filter Settings",
+      "value": "细节环绕/滤镜设置"
+    },
+    {
+      "key": "Determines how strongly caustics will fade out close to the surface.",
+      "value": "确定焦散在接近表面时淡出的强度。"
+    },
+    {
+      "key": "Determines the axis of offset when applying the normal maps to mirror based reflections. If reflections look broken or incorrect, try each of these options to see which matches the orientation of your surface.",
+      "value": "确定将法线贴图应用于基于镜像的反射时的偏移轴。如果反射看起来损坏或不正确，请尝试这些选项中的每一个，看看哪个选项与您的表面方向匹配。"
+    },
+    {
+      "key": "Determines the behavior of light on the surface. Primarily used to fake small details or smooth bevels on sharp edges.",
+      "value": "确定光在表面上的行为。主要用于伪造小细节或平滑锐利边缘上的斜角。"
+    },
+    {
+      "key": "Determines the color of the majority of effects in the shader.",
+      "value": "确定着色器中大多数效果的颜色。"
+    },
+    {
+      "key": "Determines the thickness of the surface. Thinner areas will let more light through.",
+      "value": "确定表面的厚度。较薄的区域会让更多的光线通过。"
+    },
+    {
+      "key": "Diffuse",
+      "value": "漫反射"
+    },
+    {
+      "key": "Diffuse Color",
+      "value": "漫反射颜色"
+    },
+    {
+      "key": "Diffuse Mask",
+      "value": "漫反射遮罩"
+    },
+    {
+      "key": "Diffuse Shading",
+      "value": "漫反射着色"
+    },
+    {
+      "key": "Direct Intensity",
+      "value": "直接强度"
+    },
+    {
+      "key": "Direct Occlusion",
+      "value": "直接环境光遮蔽"
+    },
+    {
+      "key": "Direct Strength",
+      "value": "直接强度"
+    },
+    {
+      "key": "Direction",
+      "value": "方向"
+    },
+    {
+      "key": "Directional Shadows",
+      "value": "平行光阴影"
+    },
+    {
+      "key": "Directional Toon Ramp",
+      "value": "平行光卡通色阶"
+    },
+    {
+      "key": "Directionality",
+      "value": "方向性"
+    },
+    {
+      "key": "Disabled",
+      "value": "禁用"
+    },
+    {
+      "key": "Disney Term",
+      "value": "Disney 漫反射项"
+    },
+    {
+      "key": "Dispersion",
+      "value": "色散"
+    },
+    {
+      "key": "Display Range Gizmos",
+      "value": "显示范围辅助线"
+    },
+    {
+      "key": "Dissolve",
+      "value": "溶解"
+    },
+    {
+      "key": "Dissolve ",
+      "value": "溶解 "
+    },
+    {
+      "key": "Dissolve Amount",
+      "value": "溶解量"
+    },
+    {
+      "key": "Dissolve Map",
+      "value": "溶解贴图"
+    },
+    {
+      "key": "Dissolve Mask",
+      "value": "溶解遮罩"
+    },
+    {
+      "key": "Dissolves areas of the material where the brightness of this texture falls below the dissolve amount value.",
+      "value": "溶解材质中该贴图的亮度低于溶解量值的区域。"
+    },
+    {
+      "key": "Distance",
+      "value": "距离"
+    },
+    {
+      "key": "Distance Fade",
+      "value": "距离渐隐"
+    },
+    {
+      "key": "Distort UVs",
+      "value": "扭曲 UV"
+    },
+    {
+      "key": "Distortion",
+      "value": "扭曲"
+    },
+    {
+      "key": "Distortion ",
+      "value": "扭曲 "
+    },
+    {
+      "key": "Distortion Scale",
+      "value": "扭曲缩放"
+    },
+    {
+      "key": "Distortion Speed",
+      "value": "扭曲速度"
+    },
+    {
+      "key": "Distortion Strength",
+      "value": "扭曲强度"
+    },
+    {
+      "key": "Distortion Texture",
+      "value": "扭曲贴图"
+    },
+    {
+      "key": "Dither",
+      "value": "抖动"
+    },
+    {
+      "key": "Dithered",
+      "value": "抖动"
+    },
+    {
+      "key": "Dithering",
+      "value": "抖动"
+    },
+    {
+      "key": "Documentation",
+      "value": "文档"
+    },
+    {
+      "key": "DoubleSided",
+      "value": "双面"
+    },
+    {
+      "key": "Down / Up",
+      "value": "下 / 上"
+    },
+    {
+      "key": "Droplet Map",
+      "value": "水滴贴图"
+    },
+    {
+      "key": "Droplets",
+      "value": "水滴"
+    },
+    {
+      "key": "Drying Time",
+      "value": "干燥时间"
+    },
+    {
+      "key": "Dynamic Droplets",
+      "value": "动态水滴"
+    },
+    {
+      "key": "Each normal map (and some other textures) are sampled twice with different uvs. This texture will determine the pattern for blending between the two samples.",
+      "value": "每个法线贴图（以及一些其他贴图）都使用不同的 uvs 进行两次采样。该贴图将确定两个样本之间的混合模式。"
+    },
+    {
+      "key": "Edge Calm",
+      "value": "边缘平缓度"
+    },
+    {
+      "key": "Edge Fade",
+      "value": "边缘渐隐"
+    },
+    {
+      "key": "Edge Foam",
+      "value": "边缘泡沫"
+    },
+    {
+      "key": "Emission",
+      "value": "自发光"
+    },
+    {
+      "key": "Emission ",
+      "value": "自发光 "
+    },
+    {
+      "key": "Emission (AO)",
+      "value": "自发光（AO）"
+    },
+    {
+      "key": "Emission Map",
+      "value": "自发光贴图"
+    },
+    {
+      "key": "Emission Mask",
+      "value": "自发光遮罩"
+    },
+    {
+      "key": "Emission Pattern 1",
+      "value": "自发光图案 1"
+    },
+    {
+      "key": "Emission Pattern 2",
+      "value": "自发光图案 2"
+    },
+    {
+      "key": "Emission Pulse",
+      "value": "自发光脉冲"
+    },
+    {
+      "key": "Emission Pulse Mask",
+      "value": "自发光脉冲遮罩"
+    },
+    {
+      "key": "Emission Strength",
+      "value": "自发光强度"
+    },
+    {
+      "key": "Enable",
+      "value": "启用"
+    },
+    {
+      "key": "Enable Mix Tint",
+      "value": "启用混合色调"
+    },
+    {
+      "key": "Enable Transforms",
+      "value": "启用变换"
+    },
+    {
+      "key": "Enable height mapping utilizing whichever channel is selected from the packed texture.",
+      "value": "利用从打包贴图中选择的通道启用高度映射。"
+    },
+    {
+      "key": "Enable in VR",
+      "value": "在 VR 中启用"
+    },
+    {
+      "key": "Enables additive light volumes. See Light Volumes documentation for more info.",
+      "value": "启用附加光照体积。有关更多信息，请参阅 Light Volumes 文档。"
+    },
+    {
+      "key": "Enables or disables shading. If you aren't using any shading features, disabling this can provide a huge performance boost",
+      "value": "启用或禁用阴影。如果您不使用任何着色功能，禁用此功能可以带来巨大的性能提升"
+    },
+    {
+      "key": "Enables or disables unity scene fog on this material.",
+      "value": "启用或禁用此材质上的 Unity 场景雾。"
+    },
+    {
+      "key": "Enables scale/offset/scrolling options for all masks. Keep this disabled unless you really need to use those options, as it can be expensive.",
+      "value": "为所有遮罩启用缩放、偏移和滚动选项。除非确实需要使用这些选项，否则请保持禁用，因为这会增加性能开销。"
+    },
+    {
+      "key": "Enables the use of height-based features including Parallax Occlusion, Layer Blending, and Puddles.",
+      "value": "允许使用基于高度的功能，包括视差遮挡、图层混合和水坑。"
+    },
+    {
+      "key": "End Position",
+      "value": "结束位置"
+    },
+    {
+      "key": "Ending Width",
+      "value": "结束宽度"
+    },
+    {
+      "key": "Env. Rim Mask",
+      "value": "环境边缘光遮罩"
+    },
+    {
+      "key": "Enviro. Rim",
+      "value": "环境边缘光"
+    },
+    {
+      "key": "Environment",
+      "value": "环境"
+    },
+    {
+      "key": "Environment Reflections",
+      "value": "环境反射"
+    },
+    {
+      "key": "Environment Rim",
+      "value": "环境边缘光"
+    },
+    {
+      "key": "Equal",
+      "value": "等于"
+    },
+    {
+      "key": "Error",
+      "value": "错误"
+    },
+    {
+      "key": "Expansion",
+      "value": "扩张"
+    },
+    {
+      "key": "Exponent",
+      "value": "指数"
+    },
+    {
+      "key": "Extra UVs",
+      "value": "额外 UV"
+    },
+    {
+      "key": "FFT Waves",
+      "value": "FFT 波浪"
+    },
+    {
+      "key": "FPS",
+      "value": "FPS"
+    },
+    {
+      "key": "Fade",
+      "value": "渐隐"
+    },
+    {
+      "key": "Fades between frames instead of immediately cutting to make the animation smoother.",
+      "value": "在帧之间淡入淡出而不是立即剪切以使动画更流畅。"
+    },
+    {
+      "key": "Fades out the edges of particles where they interesect with opaque geometry to hide harsh cutoffs.",
+      "value": "淡出粒子与不透明几何体相交处的边缘，以隐藏粗糙的截断。"
+    },
+    {
+      "key": "Fades the effect out based on distance. This can help with performance in larger scale environments.",
+      "value": "根据距离淡出效果。这有助于提高更大缩放环境中的性能。"
+    },
+    {
+      "key": "Fail Operation",
+      "value": "失败操作"
+    },
+    {
+      "key": "Fallback Cubemap",
+      "value": "后备立方体贴图"
+    },
+    {
+      "key": "Fallback Shader",
+      "value": "后备着色器"
+    },
+    {
+      "key": "Falloff",
+      "value": "衰减"
+    },
+    {
+      "key": "Falloff Size",
+      "value": "衰减尺寸"
+    },
+    {
+      "key": "Far Max Range",
+      "value": "远最大范围"
+    },
+    {
+      "key": "Far Min Range",
+      "value": "远最小范围"
+    },
+    {
+      "key": "Fill Opacity",
+      "value": "填充不透明度"
+    },
+    {
+      "key": "Filter Mask",
+      "value": "滤镜遮罩"
+    },
+    {
+      "key": "Filtering",
+      "value": "滤镜"
+    },
+    {
+      "key": "Filtering ",
+      "value": "滤镜 "
+    },
+    {
+      "key": "Filtering will be applied to the entire outline, rather than just the areas allowed by the Filtering Mask.",
+      "value": "滤镜将应用于整个描边，而不仅仅是滤镜遮罩允许的区域。"
+    },
+    {
+      "key": "Filtering will be applied to the final output color instead of the base color.",
+      "value": "滤镜将应用于最终输出颜色而不是基础颜色。"
+    },
+    {
+      "key": "Final Color",
+      "value": "最终颜色"
+    },
+    {
+      "key": "Final Color:\nApplies lightmaps to the final color output. This is much more visible, but can result in very unrealistic visuals if the grabpass is darkened or lightened too much.\n\nSpecularity:\nApplies lightmaps only to specularity. This is more realistic, but often far less discernable.",
+      "value": "最终颜色：\n将光照贴图应用于最终颜色输出。这样更明显，但如果 GrabPass 过暗或过亮，可能会导致非常不真实的视觉效果。\n\n高光：\n仅将光照贴图应用于高光。这样更真实，但通常更难辨认。"
+    },
+    {
+      "key": "Fix Now",
+      "value": "立即修复"
+    },
+    {
+      "key": "Fix Vertex Streams",
+      "value": "修复顶点流"
+    },
+    {
+      "key": "Flip Normals on Backfaces",
+      "value": "翻转背面法线"
+    },
+    {
+      "key": "Flipbook",
+      "value": "序列帧"
+    },
+    {
+      "key": "Flipbook Asset",
+      "value": "序列帧资源"
+    },
+    {
+      "key": "Flipbook Blending",
+      "value": "序列帧混合"
+    },
+    {
+      "key": "Flipbook Mode",
+      "value": "序列帧模式"
+    },
+    {
+      "key": "Flow",
+      "value": "流动"
+    },
+    {
+      "key": "Flow Map",
+      "value": "流动贴图"
+    },
+    {
+      "key": "Flow Map Scale",
+      "value": "流动贴图缩放"
+    },
+    {
+      "key": "Flow Mapping",
+      "value": "流动映射"
+    },
+    {
+      "key": "Flowmap Alpha",
+      "value": "流向贴图的 Alpha"
+    },
+    {
+      "key": "Foam",
+      "value": "泡沫"
+    },
+    {
+      "key": "Foam Map",
+      "value": "泡沫贴图"
+    },
+    {
+      "key": "Foam Texture",
+      "value": "泡沫贴图"
+    },
+    {
+      "key": "Fog",
+      "value": "雾"
+    },
+    {
+      "key": "Fog ",
+      "value": "雾 "
+    },
+    {
+      "key": "Fog Contribution",
+      "value": "雾影响"
+    },
+    {
+      "key": "Forces all colors to be a similar shade, varying only in brightness and saturation",
+      "value": "强制所有颜色具有相似的色调，仅在亮度和饱和度方面有所不同"
+    },
+    {
+      "key": "Forces shadows to be rendered anywhere the texture is not white.",
+      "value": "强制在贴图非白色的任何地方渲染阴影。"
+    },
+    {
+      "key": "Found in:",
+      "value": "位置"
+    },
+    {
+      "key": "Frame",
+      "value": "帧"
+    },
+    {
+      "key": "Frame Size",
+      "value": "帧尺寸"
+    },
+    {
+      "key": "Frames per second.",
+      "value": "每秒播放的帧数。"
+    },
+    {
+      "key": "Frequency",
+      "value": "频率"
+    },
+    {
+      "key": "Fresnel",
+      "value": "菲涅耳"
+    },
+    {
+      "key": "Front",
+      "value": "正面"
+    },
+    {
+      "key": "Full",
+      "value": "完整"
+    },
+    {
+      "key": "GGX Specular Highlights.",
+      "value": "GGX 高光。"
+    },
+    {
+      "key": "GGX Steps",
+      "value": "GGX 步数"
+    },
+    {
+      "key": "GGX Strength",
+      "value": "GGX 强度"
+    },
+    {
+      "key": "GLASS",
+      "value": "玻璃"
+    },
+    {
+      "key": "General",
+      "value": "常规"
+    },
+    {
+      "key": "Generation Speed",
+      "value": "生成速度"
+    },
+    {
+      "key": "Glitch",
+      "value": "故障效果"
+    },
+    {
+      "key": "Glitter",
+      "value": "闪粉"
+    },
+    {
+      "key": "Global Falloff Shape",
+      "value": "全局衰减形状"
+    },
+    {
+      "key": "Global Max Range",
+      "value": "全局最大范围"
+    },
+    {
+      "key": "Global Min Range",
+      "value": "全局最小范围"
+    },
+    {
+      "key": "Global Remap",
+      "value": "全局重映射"
+    },
+    {
+      "key": "Global Roughness",
+      "value": "全局粗糙度"
+    },
+    {
+      "key": "Global Strength",
+      "value": "全局强度"
+    },
+    {
+      "key": "Global Tint",
+      "value": "全局色调"
+    },
+    {
+      "key": "Grabpass",
+      "value": "屏幕抓取"
+    },
+    {
+      "key": "Grabpass Tint",
+      "value": "GrabPass 色调"
+    },
+    {
+      "key": "Gradient",
+      "value": "渐变"
+    },
+    {
+      "key": "Gradient Exemption Mask",
+      "value": "渐变豁免遮罩"
+    },
+    {
+      "key": "Gradient Masking",
+      "value": "渐变遮罩"
+    },
+    {
+      "key": "Greater",
+      "value": "大于"
+    },
+    {
+      "key": "Greater Equal",
+      "value": "大于等于"
+    },
+    {
+      "key": "GreaterEqual",
+      "value": "大于等于"
+    },
+    {
+      "key": "Green",
+      "value": "绿"
+    },
+    {
+      "key": "Green Channel",
+      "value": "绿色通道"
+    },
+    {
+      "key": "Green Inversion",
+      "value": "绿色反转"
+    },
+    {
+      "key": "Green Saturation",
+      "value": "绿色饱和度"
+    },
+    {
+      "key": "HDR",
+      "value": "HDR"
+    },
+    {
+      "key": "HSV:\nStandard hue shift model.\n\nOklab:\nA more subtle, less saturated hue shift.",
+      "value": "HSV：\n标准色调偏移模型。\n\nOklab：\n更微妙、饱和度更低的色调变化。"
+    },
+    {
+      "key": "Hair Continuity",
+      "value": "毛发连续性"
+    },
+    {
+      "key": "Hair Density",
+      "value": "毛发密度"
+    },
+    {
+      "key": "Hair Intensity",
+      "value": "毛发强度"
+    },
+    {
+      "key": "Hair Strength",
+      "value": "毛发强度"
+    },
+    {
+      "key": "Hard Edges",
+      "value": "硬边缘"
+    },
+    {
+      "key": "Height",
+      "value": "高度"
+    },
+    {
+      "key": "Height Channel",
+      "value": "高度通道"
+    },
+    {
+      "key": "Height Falloff",
+      "value": "高度衰减"
+    },
+    {
+      "key": "Height Filter",
+      "value": "高度滤镜"
+    },
+    {
+      "key": "Height Map",
+      "value": "高度贴图"
+    },
+    {
+      "key": "Height Mapping",
+      "value": "高度映射"
+    },
+    {
+      "key": "Height Mask",
+      "value": "高度遮罩"
+    },
+    {
+      "key": "Height Offset",
+      "value": "高度偏移"
+    },
+    {
+      "key": "Height Samples",
+      "value": "高度采样"
+    },
+    {
+      "key": "Height Strength",
+      "value": "高度强度"
+    },
+    {
+      "key": "Height-Based Tinting",
+      "value": "基于高度的着色"
+    },
+    {
+      "key": "Hidden",
+      "value": "隐藏"
+    },
+    {
+      "key": "Hide in Camera",
+      "value": "在相机中隐藏"
+    },
+    {
+      "key": "Hide in Mirror",
+      "value": "在镜中隐藏"
+    },
+    {
+      "key": "Highs",
+      "value": "高频"
+    },
+    {
+      "key": "Horizon Adjustment",
+      "value": "地平线调整"
+    },
+    {
+      "key": "Horizon Adjustment Distance",
+      "value": "地平线调整距离"
+    },
+    {
+      "key": "Hour Hand",
+      "value": "时针"
+    },
+    {
+      "key": "How bright the foam texture has to be before foam shows. Higher values keep only its brightest parts.",
+      "value": "泡沫纹理达到此亮度才会显示。数值越高，保留的部分越亮。"
+    },
+    {
+      "key": "How bright the lace texture has to be before it shows. Higher values keep only its brightest parts.",
+      "value": "网状泡沫纹理达到此亮度才会显示。数值越高，保留的部分越亮。"
+    },
+    {
+      "key": "How bright the sunlight the water scatters toward you is, in the Depth Tint. Water scatters it mostly the way it was going, so it glows around the sun, brightest right next to it. It dims as the sun gets low, and fades the deeper you are, sooner with a shorter fog Distance.",
+      "value": "控制水体向视线方向散射阳光的亮度，颜色取自深度染色。散射光主要沿原方向传播，因此太阳周围会发光，越靠近太阳越亮。太阳高度降低或潜得越深，光晕就越暗。雾距离越短，光晕消失得越快。"
+    },
+    {
+      "key": "How bright what's above looks through Snell's window, the sun in it too. Light coming into water squeezes into the window's narrower cone, which makes it 1.78 times brighter, the default. Higher values blow it out further, and light up the ripples facing it past its edge.",
+      "value": "控制透过斯涅尔窗看到的水上景物和太阳的亮度。光进入水中后集中到较窄的圆锥内，默认亮度为原来的 1.78 倍。提高数值会增强过曝效果，并照亮窗口边缘外朝向它的涟漪。"
+    },
+    {
+      "key": "How deep the water is below its surface, in meters. The underwater effect reaches this far down. Make the underwater mesh again after changing it.",
+      "value": "从水面向下计算的水深，单位为米。水下效果会延伸到此深度。修改后请重新生成水下网格。"
+    },
+    {
+      "key": "How far apart the colors of the light come to a focus, which tints the edges of the bright lines. Real water does this a little.",
+      "value": "控制不同颜色的光聚焦时的分离程度，使焦散亮纹的边缘带有颜色。真实水体也有轻微的色散。"
+    },
+    {
+      "key": "How far down the waves the glow reaches.",
+      "value": "控制发光效果从波峰向下延伸的距离。"
+    },
+    {
+      "key": "How far from the start position the gradient will reach.",
+      "value": "渐变将到达距离起始位置多远。"
+    },
+    {
+      "key": "How far from the water's edge the waves calm down, in meters, so they don't clip through shores, piers and other objects through the surface. 0 turns it off. Reads the water map.",
+      "value": "控制水边波浪逐渐平静的范围，单位为米，避免波浪穿过岸边、栈桥或其他穿出水面的物体。设为 0 关闭。此功能会读取水体贴图。"
+    },
+    {
+      "key": "How far light goes through the water to turn the Color, in meters. Shorter is murkier water.",
+      "value": "光线穿过多少米的水后会变为指定颜色。距离越短，水越浑浊。"
+    },
+    {
+      "key": "How far the waves move the caustics around. 1 is physically accurate.",
+      "value": "波浪带动焦散移动的幅度。1 对应真实的物理效果。"
+    },
+    {
+      "key": "How far thin foam moves with the normal maps.",
+      "value": "薄层泡沫随法线贴图移动的幅度。"
+    },
+    {
+      "key": "How far through the water, in meters, until the fog covers half of what's behind it. It halves again every Distance, until it covers everything at 8 times Distance. The sunlight coming down through the water fades with it too, half as fast.",
+      "value": "光在水中传播多少米后，水雾会遮住后方景物的一半。之后每经过相同距离，可见度再减半，到 8 倍距离时完全遮蔽。从上方射入水中的阳光也会衰减，速度为上述的一半。"
+    },
+    {
+      "key": "How long surfaces take to dry after the water last leaves them, in seconds, fading from wet to dry over that time. Waves that keep washing over a surface keep it wet.",
+      "value": "水退去后，表面从湿润逐渐恢复到干燥所需的时间，单位为秒。持续受到波浪冲刷的表面会保持湿润。"
+    },
+    {
+      "key": "How many layers of noise should be generated. Fewer iterations will perform better, but look different",
+      "value": "应该产生多少层噪波。更少的迭代会表现更好，但看起来会有所不同"
+    },
+    {
+      "key": "How many layers of stars should appear. More samples is less performant.",
+      "value": "应该出现多少层星星。样本越多，性能越差。"
+    },
+    {
+      "key": "How many texels the Wetness Map has along its longer side. More gives sharper wet lines over a big area. Each step up takes 4 times the memory: about 4 MB at 256, 16 MB at 512 and 64 MB at 1024 for a square map, and costs more to update every frame.",
+      "value": "湿润度贴图长边的纹素数。分辨率越高，大范围内的干湿分界线越清晰。每升一档，内存占用变为原来的 4 倍，每帧更新的开销也会增加。以正方形贴图为例，256 约占 4 MB，512 约占 16 MB，1024 约占 64 MB。"
+    },
+    {
+      "key": "How many texels the water map has along its longer side. It holds the shadows the scene casts into the water and how much of the sky the water sees. Higher values provides better resolution for handling small objects in volumetrics.",
+      "value": "水体贴图长边的纹素数。贴图记录场景在水中投下的阴影，以及水面能看到多少天空。分辨率越高，体积效果中的小物体细节越清晰。"
+    },
+    {
+      "key": "How many texels the wetness map has along its longer side. More gives sharper wet lines over a big area. Each step up takes 4 times the memory: about 4 MB at 256, 16 MB at 512 and 64 MB at 1024 for a square map, and costs more to update every frame.",
+      "value": "湿润度贴图长边的纹素数。分辨率越高，大范围内的干湿分界线越清晰。每升一档，内存占用变为原来的 4 倍，每帧更新的开销也会增加。以正方形贴图为例，256 约占 4 MB，512 约占 16 MB，1024 约占 64 MB。"
+    },
+    {
+      "key": "How many times each reflection ray checks for a hit along its way. Fewer steps are faster, but thin objects get missed and the edges of reflections get noisier, most of all far away.",
+      "value": "每条反射射线沿途检测相交的次数。步数较少时速度更快，但可能漏掉较薄的物体，反射边缘也会产生更多噪点，远处尤其明显。"
+    },
+    {
+      "key": "How many times the flipbooks repeat. The normal map and wave flipbooks share it, so they line up.",
+      "value": "序列帧贴图的平铺次数。法线和波浪序列帧共用此值，以保持对齐。"
+    },
+    {
+      "key": "How metallic a surface should look. Higher values will decrease visibility of base color in favor of reflective color to simulate the behavior of metal surfaces in real life. Lower values will look more akin to plastic.",
+      "value": "表面应该看起来有多金属。较高的值将降低基础颜色的可见度，有利于反射颜色来模拟现实生活中金属表面的行为。较低的值看起来更类似于塑料。"
+    },
+    {
+      "key": "How much darker the fog gets in the sun's shadows, like under a pier or a boat. 0 keeps the fog the same everywhere. The shadows need a water map baked for the scene's sun.",
+      "value": "控制太阳阴影中的水雾变暗程度，例如栈桥或船只下方。设为 0 时各处水雾亮度一致。阴影需要按场景太阳光烘焙水体贴图。"
+    },
+    {
+      "key": "How much darker the fog is looking down into the deep, and brighter looking up from under the water. Higher values make deep water darker.",
+      "value": "控制向下看深水时水雾变暗、从水下向上看时水雾变亮的程度。数值越高，深水越暗。"
+    },
+    {
+      "key": "How much darker the surface gets while it's soaked. Metals don't darken.",
+      "value": "控制表面浸湿后变暗的程度。金属表面不会变暗。"
+    },
+    {
+      "key": "How much deeper things get colored and darkened too, since the light reaching them came down through the water first. At 1 it counts the whole way down from the surface.",
+      "value": "光照到物体前会先穿过上方的水层。此项控制这段路径对物体颜色和亮度的额外影响。设为 1 时计入从水面到物体的全部深度。"
+    },
+    {
+      "key": "How much glossier the surface gets while it's wet.",
+      "value": "控制表面湿润后光泽增强的程度。"
+    },
+    {
+      "key": "How much of the foam texture the folding crests of the waves show. A gentle fold leaves its brightest strands, a hard one fills in solid.",
+      "value": "控制卷曲波峰上显示的泡沫纹理量。轻微卷曲时只显示最亮的细纹，强烈卷曲时泡沫会连成一片。"
+    },
+    {
+      "key": "How much the ambient occlusion fades out while the surface is wet, as the film of water fills in its cracks.",
+      "value": "水膜填满缝隙后，表面环境光遮蔽减弱的程度。"
+    },
+    {
+      "key": "How much the normal maps and height map smooth out while the surface is wet, like water filling in the bumps of sand. Leave it off for surfaces that keep their shape when wet, like rock.",
+      "value": "控制湿润时法线贴图和高度贴图被抚平的程度，例如水填平沙地上的凹凸。岩石等遇水后仍保持原有形状的表面建议关闭此项。"
+    },
+    {
+      "key": "How much the ripples and waves bend the view into the water, which shifts what's under them further the deeper the water is. 1 is real water's bend. 0 turns refraction off.",
+      "value": "控制涟漪与波浪造成的折射。水越深，水下景物的视觉偏移越大。1 对应真实水体的折射，0 关闭折射。"
+    },
+    {
+      "key": "How quickly the foam fades away from the edge. Higher values give a thinner band of foam.",
+      "value": "泡沫离开边缘后淡出的速度。数值越高，泡沫带越窄。"
+    },
+    {
+      "key": "How rough or smooth the surface should look. Rougher surfaces scatter more light rather than directly reflecting it as a mirror image.",
+      "value": "表面应该看起来有多粗糙或光滑。粗糙的表面会散射更多的光，而不是直接将其反射为镜像。"
+    },
+    {
+      "key": "How rough the foam should be when calculating reflections and specular highlights.",
+      "value": "计算反射和高光时泡沫应该有多粗糙。"
+    },
+    {
+      "key": "How sharply a crest has to fold before it makes foam. Higher values keep it to the steepest, breaking crests.",
+      "value": "波峰卷曲到何种程度才会产生泡沫。数值越高，越只有陡峭、即将破碎的波峰才会起泡。"
+    },
+    {
+      "key": "How smooth or rough the surface should look. Smoother surfaces scatter less light, making reflections clearer, and specular highlights smaller/sharper.",
+      "value": "表面应该看起来有多光滑或粗糙。更光滑的表面散射的光更少，使反射更清晰，高光更小/更锐利。"
+    },
+    {
+      "key": "How strongly the noise texture breaks up the foam.",
+      "value": "噪波纹理打散泡沫的强度。"
+    },
+    {
+      "key": "How thick the foam can get before it stops moving. Lower values keep more of the foam still, and values above 1 let even the thickest foam move.",
+      "value": "泡沫达到此厚度后停止移动。数值越低，静止的泡沫越多。超过 1 时，最厚的泡沫也会移动。"
+    },
+    {
+      "key": "How visible the foam is along the edges.",
+      "value": "控制边缘泡沫的可见程度。"
+    },
+    {
+      "key": "Hue",
+      "value": "色调"
+    },
+    {
+      "key": "Hue Mode",
+      "value": "色调模式"
+    },
+    {
+      "key": "Hue Range",
+      "value": "色调范围"
+    },
+    {
+      "key": "Hue Shift",
+      "value": "色相偏移"
+    },
+    {
+      "key": "INVALID STYLE SELECTION",
+      "value": "样式选择无效"
+    },
+    {
+      "key": "IOR",
+      "value": "折射率"
+    },
+    {
+      "key": "Ignore Environment",
+      "value": "忽略环境"
+    },
+    {
+      "key": "Ignore Filter Mask",
+      "value": "忽略滤镜遮罩"
+    },
+    {
+      "key": "Ignore Realtime GI",
+      "value": "忽略实时 GI"
+    },
+    {
+      "key": "Ignored Layers",
+      "value": "忽略的图层"
+    },
+    {
+      "key": "Image",
+      "value": "图像"
+    },
+    {
+      "key": "Image Clamp",
+      "value": "图像限制"
+    },
+    {
+      "key": "Image Overlay",
+      "value": "图像叠加"
+    },
+    {
+      "key": "Image Overlay ",
+      "value": "图像叠加 "
+    },
+    {
+      "key": "Include Filtering",
+      "value": "包含滤镜"
+    },
+    {
+      "key": "Include Shadows",
+      "value": "包含阴影"
+    },
+    {
+      "key": "Includes mesh normals in refraction calculations. Do not use on flat surfaces.",
+      "value": "在折射计算中包括网格法线。请勿在平面上使用。"
+    },
+    {
+      "key": "Incorrect or missing vertex streams detected:\n",
+      "value": "检测到不正确或丢失的顶点流：\n"
+    },
+    {
+      "key": "Increases the roughness on rounded corners of normals to hide sparkly artifacts from specular lighting.",
+      "value": "增加法线圆角处的粗糙度，以隐藏高光光照产生的闪烁伪影。"
+    },
+    {
+      "key": "Increment Saturate",
+      "value": "递增（饱和）"
+    },
+    {
+      "key": "Increment Wrap",
+      "value": "递增（循环）"
+    },
+    {
+      "key": "IncrementSaturate",
+      "value": "递增（饱和）"
+    },
+    {
+      "key": "IncrementWrap",
+      "value": "递增（循环）"
+    },
+    {
+      "key": "Indirect Intensity",
+      "value": "间接强度"
+    },
+    {
+      "key": "Indirect Occlusion",
+      "value": "间接环境光遮蔽"
+    },
+    {
+      "key": "Indirect Strength",
+      "value": "间接强度"
+    },
+    {
+      "key": "Instability",
+      "value": "不稳定度"
+    },
+    {
+      "key": "Intensity",
+      "value": "强度"
+    },
+    {
+      "key": "Interpolates between GGX and anisotropic specular when using the combined specular mode.",
+      "value": "使用组合反射模式时，在 GGX 和各向异性反射之间进行插值。"
+    },
+    {
+      "key": "Invert",
+      "value": "反转"
+    },
+    {
+      "key": "Invert Axis",
+      "value": "反转轴"
+    },
+    {
+      "key": "Invert Tint",
+      "value": "反转色调"
+    },
+    {
+      "key": "Invert X",
+      "value": "反转 X"
+    },
+    {
+      "key": "Invert Y",
+      "value": "反转 Y"
+    },
+    {
+      "key": "Invisible",
+      "value": "不可见"
+    },
+    {
+      "key": "Iridescence",
+      "value": "虹彩"
+    },
+    {
+      "key": "Iterations",
+      "value": "迭代次数"
+    },
+    {
+      "key": "Keep",
+      "value": "保留"
+    },
+    {
+      "key": "LTCGI",
+      "value": "LTCGI"
+    },
+    {
+      "key": "LUT for Filament SM",
+      "value": "Filament SM 的 LUT"
+    },
+    {
+      "key": "Lace Texture",
+      "value": "泡沫纹理"
+    },
+    {
+      "key": "Layer 1 (R)",
+      "value": "第 1 层 (R)"
+    },
+    {
+      "key": "Layer 1 Thickness",
+      "value": "第 1 层厚度"
+    },
+    {
+      "key": "Layer 2 (G)",
+      "value": "第 2 层 (G)"
+    },
+    {
+      "key": "Layer 2 Thickness",
+      "value": "第 2 层厚度"
+    },
+    {
+      "key": "Layer 3 (B)",
+      "value": "第 3 层 (B)"
+    },
+    {
+      "key": "Layer Blend",
+      "value": "图层混合"
+    },
+    {
+      "key": "Layer Blend Threshold",
+      "value": "图层混合阈值"
+    },
+    {
+      "key": "Layer Blending",
+      "value": "图层混合"
+    },
+    {
+      "key": "Layer Blending Source",
+      "value": "图层混合来源"
+    },
+    {
+      "key": "Layer Edge Mask",
+      "value": "图层边缘遮罩"
+    },
+    {
+      "key": "Layer Height Blend",
+      "value": "图层高度混合"
+    },
+    {
+      "key": "Layers",
+      "value": "层数"
+    },
+    {
+      "key": "Lean",
+      "value": "倾斜"
+    },
+    {
+      "key": "Left / Right",
+      "value": "左 / 右"
+    },
+    {
+      "key": "Lerp",
+      "value": "线性插值"
+    },
+    {
+      "key": "Lerp Blend",
+      "value": "线性插值混合"
+    },
+    {
+      "key": "Less",
+      "value": "小于"
+    },
+    {
+      "key": "Less Equal",
+      "value": "小于等于"
+    },
+    {
+      "key": "LessEqual",
+      "value": "小于等于"
+    },
+    {
+      "key": "Letterbox",
+      "value": "黑边"
+    },
+    {
+      "key": "Light Direction",
+      "value": "光照方向"
+    },
+    {
+      "key": "Light Reactivity",
+      "value": "光照响应"
+    },
+    {
+      "key": "Light Volume",
+      "value": "光照体积"
+    },
+    {
+      "key": "Light Volumes",
+      "value": "光照体积"
+    },
+    {
+      "key": "Light mesh data",
+      "value": "光照网格数据"
+    },
+    {
+      "key": "Light texture 0",
+      "value": "光照贴图 0"
+    },
+    {
+      "key": "Light texture 1",
+      "value": "光照贴图 1"
+    },
+    {
+      "key": "Light texture 2, intended for indirect light",
+      "value": "光照贴图 2，用于间接光"
+    },
+    {
+      "key": "Light texture 3 and above, intended for static lights",
+      "value": "光照贴图 3 及以上，用于静态光"
+    },
+    {
+      "key": "Lighting",
+      "value": "光照"
+    },
+    {
+      "key": "Lighting Model",
+      "value": "光照模型"
+    },
+    {
+      "key": "Lighting Threshold",
+      "value": "光照阈值"
+    },
+    {
+      "key": "Lightmap Emission Strength",
+      "value": "光照贴图自发光强度"
+    },
+    {
+      "key": "Lightmap Saturation",
+      "value": "光照贴图饱和度"
+    },
+    {
+      "key": "Lightmap Settings",
+      "value": "光照贴图设置"
+    },
+    {
+      "key": "Lightmap Specular",
+      "value": "光照贴图高光"
+    },
+    {
+      "key": "Lightmap Strength",
+      "value": "光照贴图强度"
+    },
+    {
+      "key": "Lightmap UV",
+      "value": "光照贴图 UV"
+    },
+    {
+      "key": "Lightmap UV Distortion",
+      "value": "光照贴图 UV 扭曲"
+    },
+    {
+      "key": "Lightness",
+      "value": "亮度"
+    },
+    {
+      "key": "Lights Clear Fog",
+      "value": "灯光驱散雾气"
+    },
+    {
+      "key": "Lights the whole water as if the realtime light came from this direction, pointing toward it, and the water map bakes for it. Off, the water follows the scene's realtime or baked sun, and this direction only stands in when there's neither.",
+      "value": "开启后，整片水体按指定方向的实时光照明，烘焙水体贴图时也使用该方向。关闭时跟随场景中的实时或烘焙太阳光，两者都没有时才使用此方向。"
+    },
+    {
+      "key": "Line Color",
+      "value": "线条颜色"
+    },
+    {
+      "key": "Lit",
+      "value": "受光"
+    },
+    {
+      "key": "Local",
+      "value": "局部"
+    },
+    {
+      "key": "Lock ",
+      "value": "锁定 "
+    },
+    {
+      "key": "Lock To World",
+      "value": "锁定世界坐标"
+    },
+    {
+      "key": "Lock in children",
+      "value": "锁定子材质"
+    },
+    {
+      "key": "Low Mids",
+      "value": "中低频"
+    },
+    {
+      "key": "Main",
+      "value": "主"
+    },
+    {
+      "key": "Main Texture",
+      "value": "主贴图"
+    },
+    {
+      "key": "Manual Bias",
+      "value": "手动偏移"
+    },
+    {
+      "key": "Manual Blend",
+      "value": "手动混合"
+    },
+    {
+      "key": "Manual Roughness",
+      "value": "手动粗糙度"
+    },
+    {
+      "key": "Manual frame scrubbing will not behave correctly when rows and columns are both set to 0.",
+      "value": "当行和列都设置为 0 时，手动帧清理将无法正确运行。"
+    },
+    {
+      "key": "Manually controls the specularity bias. This tints the specular highlight based on either the base color, or the light color.",
+      "value": "手动控制高光偏移。它会根据基础颜色或光照颜色为高光着色。"
+    },
+    {
+      "key": "Map Size",
+      "value": "贴图尺寸"
+    },
+    {
+      "key": "Margin Left/Right",
+      "value": "左右边距"
+    },
+    {
+      "key": "Margin Top/Bottom",
+      "value": "上下边距"
+    },
+    {
+      "key": "Mask",
+      "value": "遮罩"
+    },
+    {
+      "key": "Mask (RGBA)",
+      "value": "遮罩 (RGBA)"
+    },
+    {
+      "key": "Mask 1",
+      "value": "遮罩 1"
+    },
+    {
+      "key": "Mask 2",
+      "value": "遮罩 2"
+    },
+    {
+      "key": "Mask 3",
+      "value": "遮罩 3"
+    },
+    {
+      "key": "Mask 4",
+      "value": "遮罩 4"
+    },
+    {
+      "key": "Mask Texture",
+      "value": "遮罩贴图"
+    },
+    {
+      "key": "Mask for secondary maps.",
+      "value": "辅助贴图的遮罩。"
+    },
+    {
+      "key": "Masking Mode",
+      "value": "遮罩模式"
+    },
+    {
+      "key": "Masks",
+      "value": "遮罩"
+    },
+    {
+      "key": "Masks ",
+      "value": "遮罩 "
+    },
+    {
+      "key": "Masks the emission inside the gradient, so it will only be visible where the gradient is.",
+      "value": "屏蔽渐变内部的自发光，因此它仅在渐变所在的位置可见。"
+    },
+    {
+      "key": "Masks the rim effect inside the gradient, so it will only be visible where the gradient is.",
+      "value": "掩盖渐变内部的边缘效果，因此它仅在渐变所在的位置可见。"
+    },
+    {
+      "key": "Matcap",
+      "value": "Matcap"
+    },
+    {
+      "key": "Matcap Blend Mask",
+      "value": "Matcap 混合遮罩"
+    },
+    {
+      "key": "Matcap Mask",
+      "value": "Matcap 遮罩"
+    },
+    {
+      "key": "Max Brightness",
+      "value": "最大亮度"
+    },
+    {
+      "key": "Max Distance",
+      "value": "最大距离"
+    },
+    {
+      "key": "Max Factor",
+      "value": "最大系数"
+    },
+    {
+      "key": "Max Range",
+      "value": "最大范围"
+    },
+    {
+      "key": "Meniscus",
+      "value": "弯月面"
+    },
+    {
+      "key": "Mesh",
+      "value": "网格"
+    },
+    {
+      "key": "Mesh Refraction",
+      "value": "网格折射"
+    },
+    {
+      "key": "Metallic",
+      "value": "金属度"
+    },
+    {
+      "key": "Metallic Blend",
+      "value": "金属度混合"
+    },
+    {
+      "key": "Metallic Channel",
+      "value": "金属度通道"
+    },
+    {
+      "key": "Metallic Filter",
+      "value": "金属度滤镜"
+    },
+    {
+      "key": "Metallic Strength",
+      "value": "金属度强度"
+    },
+    {
+      "key": "Min Brightness",
+      "value": "最小亮度"
+    },
+    {
+      "key": "Min Distance",
+      "value": "最小距离"
+    },
+    {
+      "key": "Min Factor",
+      "value": "最小系数"
+    },
+    {
+      "key": "Min Range",
+      "value": "最小范围"
+    },
+    {
+      "key": "Minute Hand",
+      "value": "分针"
+    },
+    {
+      "key": "Mip Map Rescaling",
+      "value": "Mip 贴图重新缩放"
+    },
+    {
+      "key": "Mip Map Scale",
+      "value": "Mip 贴图缩放"
+    },
+    {
+      "key": "Mip maps are required, please enable them in the texture import settings.",
+      "value": "需要 Mip Map，请在贴图导入设置中启用。"
+    },
+    {
+      "key": "Mirror",
+      "value": "镜面"
+    },
+    {
+      "key": "Mirror Behavior",
+      "value": "镜像行为"
+    },
+    {
+      "key": "Mirror Only",
+      "value": "仅镜中可见"
+    },
+    {
+      "key": "Mirror Reflections",
+      "value": "镜面反射"
+    },
+    {
+      "key": "Mirror mode requires a VRChat mirror component with this shader selected in the custom shader field. It also requires the mesh be facing forwards on the local Z axis (see default unity quad for example). Lastly, this incurs the same performance cost as any other VRChat mirror, use it very sparingly.",
+      "value": "镜像模式需要 VRChat 镜像组件，并在自定义着色器字段中选择此着色器。网格还必须使其前方向着局部 Z 轴（可参考 Unity 默认四边形）。此外，其性能开销与其他 VRChat 镜像相同，请谨慎使用。"
+    },
+    {
+      "key": "Misc",
+      "value": "杂项"
+    },
+    {
+      "key": "Misc ",
+      "value": "杂项 "
+    },
+    {
+      "key": "Mix Cubemap",
+      "value": "混合立方体贴图"
+    },
+    {
+      "key": "Mix Line Opacity",
+      "value": "混合线不透明度"
+    },
+    {
+      "key": "Mix Line Tint",
+      "value": "混合线色调"
+    },
+    {
+      "key": "Mix Normals",
+      "value": "混合法线"
+    },
+    {
+      "key": "Mix Strength",
+      "value": "混合强度"
+    },
+    {
+      "key": "Mixes the normal maps from the textures tab into the normal map slot in this tab.",
+      "value": "将贴图选项卡中的法线贴图混合到该选项卡中的法线贴图槽中。"
+    },
+    {
+      "key": "Mixes three randomly offset copies of the texture so its tiling doesn't show. Reads the texture 3 times, or 6 times while it flows.",
+      "value": "混合三份随机偏移的纹理，隐藏重复平铺的痕迹。每次采样读取纹理 3 次，开启流动时读取 6 次。"
+    },
+    {
+      "key": "Mode",
+      "value": "模式"
+    },
+    {
+      "key": "Model",
+      "value": "模型"
+    },
+    {
+      "key": "Mono Tint",
+      "value": "单色色调"
+    },
+    {
+      "key": "Moves the base color map along the flow.",
+      "value": "让基础颜色贴图随水流移动。"
+    },
+    {
+      "key": "Moves the emission map along the flow.",
+      "value": "让自发光贴图随水流移动。"
+    },
+    {
+      "key": "Moves the foam and lace textures along the flow.",
+      "value": "让泡沫纹理和网状细节纹理随水流移动。"
+    },
+    {
+      "key": "Moves the metallic map along the flow.",
+      "value": "让金属度贴图随水流移动。"
+    },
+    {
+      "key": "Moves the normal maps, or the flipbook, along the flow.",
+      "value": "让法线贴图或法线序列帧随水流移动。"
+    },
+    {
+      "key": "Moves the roughness map along the flow.",
+      "value": "让粗糙度贴图随水流移动。"
+    },
+    {
+      "key": "Mul",
+      "value": "正片叠底"
+    },
+    {
+      "key": "Mult",
+      "value": "正片叠底"
+    },
+    {
+      "key": "Multiplier",
+      "value": "倍率"
+    },
+    {
+      "key": "Multiplies base color with vertex color.",
+      "value": "将基础颜色与顶点颜色相乘。"
+    },
+    {
+      "key": "Multiplies outline thickness by the mesh vertex colors. The darker the color, the thinner the outline.",
+      "value": "将描边厚度乘以网格顶点颜色。颜色越深，描边越细。"
+    },
+    {
+      "key": "Multiply",
+      "value": "正片叠底"
+    },
+    {
+      "key": "Multiply 2x",
+      "value": "正片叠底 ×2"
+    },
+    {
+      "key": "Multiply x2",
+      "value": "正片叠底 ×2"
+    },
+    {
+      "key": "Mulx2",
+      "value": "正片叠底 ×2"
+    },
+    {
+      "key": "Near Clipping",
+      "value": "近裁剪"
+    },
+    {
+      "key": "Near Max Range",
+      "value": "近最大范围"
+    },
+    {
+      "key": "Near Min Range",
+      "value": "近最小范围"
+    },
+    {
+      "key": "Needs a Depth Light",
+      "value": "需要深度光源（Depth Light）"
+    },
+    {
+      "key": "Never",
+      "value": "从不通过"
+    },
+    {
+      "key": "No Depth in VR",
+      "value": "VR 中无深度"
+    },
+    {
+      "key": "No Reflection",
+      "value": "无反射"
+    },
+    {
+      "key": "No map yet",
+      "value": "暂无贴图"
+    },
+    {
+      "key": "No sun",
+      "value": "未设置太阳光"
+    },
+    {
+      "key": "Noise",
+      "value": "噪波"
+    },
+    {
+      "key": "Noise ",
+      "value": "噪波 "
+    },
+    {
+      "key": "Noise (Grayscale)",
+      "value": "噪波（灰度）"
+    },
+    {
+      "key": "Noise (RGB)",
+      "value": "噪波（RGB）"
+    },
+    {
+      "key": "Noise Contribution",
+      "value": "噪声影响"
+    },
+    {
+      "key": "Noise Scale",
+      "value": "噪波缩放"
+    },
+    {
+      "key": "Noise Texture",
+      "value": "噪波贴图"
+    },
+    {
+      "key": "Noise Type",
+      "value": "噪波类型"
+    },
+    {
+      "key": "None",
+      "value": "无"
+    },
+    {
+      "key": "Nonlinear SH",
+      "value": "非线性球谐"
+    },
+    {
+      "key": "Normal",
+      "value": "法线"
+    },
+    {
+      "key": "Normal Map",
+      "value": "法线贴图"
+    },
+    {
+      "key": "Normal Map Filter",
+      "value": "法线贴图滤镜"
+    },
+    {
+      "key": "Normal Maps",
+      "value": "法线贴图"
+    },
+    {
+      "key": "Normal Refraction",
+      "value": "法线折射"
+    },
+    {
+      "key": "Normal Strength",
+      "value": "法线强度"
+    },
+    {
+      "key": "Normal Swizzle",
+      "value": "法线通道重排"
+    },
+    {
+      "key": "Normals",
+      "value": "法线"
+    },
+    {
+      "key": "Not Equal",
+      "value": "不等于"
+    },
+    {
+      "key": "Not baked",
+      "value": "未烘焙"
+    },
+    {
+      "key": "Not in an open scene",
+      "value": "当前打开的场景中未使用"
+    },
+    {
+      "key": "NotEqual",
+      "value": "不等于"
+    },
+    {
+      "key": "Note that the AreaLit package files MUST be inside a folder named AreaLit (case sensitive) directly in the Assets folder (Assets/AreaLit)",
+      "value": "AreaLit 包文件必须位于 Assets 文件夹下直接创建的、名为 AreaLit 的文件夹中（区分大小写，路径为 Assets/AreaLit）。"
+    },
+    {
+      "key": "Note: Use the Specular Blend mask in the masks tab to interpolate between GGX and Anisotropic",
+      "value": "注意：使用遮罩选项卡中的高光混合遮罩，在 GGX 和各向异性高光之间进行插值。"
+    },
+    {
+      "key": "OK",
+      "value": "确定"
+    },
+    {
+      "key": "Occlusion",
+      "value": "环境光遮蔽"
+    },
+    {
+      "key": "Occlusion Blend",
+      "value": "环境光遮蔽混合"
+    },
+    {
+      "key": "Occlusion Channel",
+      "value": "环境光遮蔽通道"
+    },
+    {
+      "key": "Occlusion Filter",
+      "value": "环境光遮蔽滤镜"
+    },
+    {
+      "key": "Occlusion Strength",
+      "value": "环境光遮蔽强度"
+    },
+    {
+      "key": "Ocean",
+      "value": "海洋"
+    },
+    {
+      "key": "Octaves",
+      "value": "倍频"
+    },
+    {
+      "key": "Off",
+      "value": "关闭"
+    },
+    {
+      "key": "Off:\nRenders both back and front faces at all times. Only use this if absolutely necessary.\n\nFront:\nCulls front faces, only displaying back faces.\n\nBack:\nCulls back faces, only displaying front faces.",
+      "value": "关闭：\n同时渲染正面和背面。仅在绝对必要时才使用此选项。\n\n正面：\n剔除正面，仅显示背面。\n\n背面：\n剔除背面，仅显示正面。"
+    },
+    {
+      "key": "Offset",
+      "value": "偏移"
+    },
+    {
+      "key": "Offset Amount",
+      "value": "偏移量"
+    },
+    {
+      "key": "Offset Clip",
+      "value": "偏移裁剪"
+    },
+    {
+      "key": "Offset Direction",
+      "value": "偏移方向"
+    },
+    {
+      "key": "Offset Filter",
+      "value": "偏移滤镜"
+    },
+    {
+      "key": "Offsets the render queue +/- this value.",
+      "value": "偏移渲染队列 +/- 此值。"
+    },
+    {
+      "key": "Offsets the render queue by this value.",
+      "value": "将渲染队列偏移指定的数值。"
+    },
+    {
+      "key": "Offsets the sampling position of the light volume to help avoid light leaking.",
+      "value": "偏移光照体积的采样位置，以帮助避免漏光。"
+    },
+    {
+      "key": "Offsets the texture sample up or down in 3D space.",
+      "value": "在 3D 空间中向上或向下偏移贴图样本。"
+    },
+    {
+      "key": "On",
+      "value": "开启"
+    },
+    {
+      "key": "Only Reflection",
+      "value": "仅反射"
+    },
+    {
+      "key": "Only Reflection:\nOnly displays the material in mirror reflections.\n\nTextured Reflection:\nDisplays an alternative base color texture in mirror reflections.\n\nNo Reflection:\nOnly displays the material outside of mirror reflections.",
+      "value": "仅反射：\n材质只出现在反射中。\n\n贴图反射：\n在反射中显示替代的基础颜色贴图。\n\n无反射：\n材质只出现在反射之外。"
+    },
+    {
+      "key": "Only applies specular highlights when a realtime light is present in the scene.",
+      "value": "仅当场景中存在实时光时才应用高光。"
+    },
+    {
+      "key": "Opacity",
+      "value": "不透明度"
+    },
+    {
+      "key": "Opaque",
+      "value": "不透明"
+    },
+    {
+      "key": "Opaque Lights",
+      "value": "不透明光照"
+    },
+    {
+      "key": "Opaque:\nDefault blending mode, has no transparency support.\n\nCutout:\nPixels outside the alpha threshold will be discarded and not rendered.\n\nDithered:\nUses a dithering pattern to apply cutout blending in a way that somewhat mimics the semi-transparency of fade.\n\nFade:\nCreates a smoothly blended transparency that takes all alpha values from 0-1 into account when determining opacity.\n\nTransparent:\nFunctions similarily to Fade, but maintains reflections and specular behavior on transparent areas (ie. glass).",
+      "value": "不透明：\n默认混合模式，不支持透明度。\n\n镂空：\n超出 Alpha 阈值的像素将被丢弃且不会渲染。\n\n抖动：\n使用抖动图案来实现镂空混合，效果有些类似半透明淡入淡出。\n\n淡入淡出：\n创建平滑混合的透明度，在确定不透明度时考虑 0-1 之间的所有 Alpha 值。\n\n透明：\n功能与淡入淡出类似，但在透明区域（例如玻璃）上保持反射和高光行为。"
+    },
+    {
+      "key": "Opaque:\nDefault blending mode, has no transparency support.\n\nCutout:\nPixels outside the alpha threshold will be discarded and not rendered.\n\nFade:\nCreates a smoothly blended transparency that takes all alpha values from 0-1 into account when determining opacity.\n\nTransparent:\nFunctions similarily to Fade, but maintains reflections and specular behavior on transparent areas (ie. glass).",
+      "value": "不透明：\n默认混合模式，不支持透明度。\n\n镂空：\n超出 Alpha 阈值的像素将被丢弃且不会渲染。\n\n淡入淡出：\n创建平滑混合的透明度，在确定不透明度时考虑 0-1 之间的所有 Alpha 值。\n\n透明：\n功能与淡入淡出类似，但在透明区域（即玻璃）上保持反射和高光行为。"
+    },
+    {
+      "key": "Open this shader's documentation in your browser.",
+      "value": "在浏览器中打开此着色器的文档。"
+    },
+    {
+      "key": "Open this tab's documentation in your browser.",
+      "value": "在浏览器中打开此分组的文档。"
+    },
+    {
+      "key": "Oscilloscope",
+      "value": "示波器"
+    },
+    {
+      "key": "Out of date",
+      "value": "需要重新烘焙"
+    },
+    {
+      "key": "Outer Perimeter",
+      "value": "外边界"
+    },
+    {
+      "key": "Outline",
+      "value": "描边"
+    },
+    {
+      "key": "Outline ",
+      "value": "描边 "
+    },
+    {
+      "key": "Outline Thickness",
+      "value": "描边厚度"
+    },
+    {
+      "key": "Outline Thickness Mask",
+      "value": "描边厚度遮罩"
+    },
+    {
+      "key": "Outlines",
+      "value": "描边"
+    },
+    {
+      "key": "Outlines ",
+      "value": "描边 "
+    },
+    {
+      "key": "Outlines are only available to opaque materials.",
+      "value": "描边仅适用于不透明材质。"
+    },
+    {
+      "key": "Overlay",
+      "value": "叠加"
+    },
+    {
+      "key": "PARTICLES",
+      "value": "粒子"
+    },
+    {
+      "key": "Pack Anyway",
+      "value": "仍然打包"
+    },
+    {
+      "key": "Pack Textures",
+      "value": "打包贴图"
+    },
+    {
+      "key": "Packed",
+      "value": "通道打包"
+    },
+    {
+      "key": "Packed Height",
+      "value": "打包高度"
+    },
+    {
+      "key": "Packed Map",
+      "value": "打包贴图"
+    },
+    {
+      "key": "Packed Mask",
+      "value": "打包遮罩"
+    },
+    {
+      "key": "Packed Metallic",
+      "value": "金属度打包贴图"
+    },
+    {
+      "key": "Packed Texture",
+      "value": "打包贴图"
+    },
+    {
+      "key": "Packing bakes in their tiling and drops the UV animation.",
+      "value": "打包会将贴图平铺设置烘焙进去，并丢弃 UV 动画。"
+    },
+    {
+      "key": "Panel",
+      "value": "面板"
+    },
+    {
+      "key": "Panosphere",
+      "value": "全景球面"
+    },
+    {
+      "key": "Parallax Occlusion",
+      "value": "视差遮蔽"
+    },
+    {
+      "key": "Parallax Offset",
+      "value": "视差偏移"
+    },
+    {
+      "key": "Particle",
+      "value": "粒子"
+    },
+    {
+      "key": "Particles",
+      "value": "粒子"
+    },
+    {
+      "key": "Parts of the outline closer to the camera than this value will not be rendered.",
+      "value": "距离相机比该值更近的描边部分将不会被渲染。"
+    },
+    {
+      "key": "Pass Operation",
+      "value": "Pass 操作"
+    },
+    {
+      "key": "Paste",
+      "value": "粘贴"
+    },
+    {
+      "key": "Paste ",
+      "value": "粘贴 "
+    },
+    {
+      "key": "Pattern",
+      "value": "图案"
+    },
+    {
+      "key": "Pattern Preset",
+      "value": "图案预设"
+    },
+    {
+      "key": "Per Light",
+      "value": "按光源"
+    },
+    {
+      "key": "Pixel",
+      "value": "像素"
+    },
+    {
+      "key": "Pixelation",
+      "value": "像素化"
+    },
+    {
+      "key": "Placed Foam",
+      "value": "手动放置的泡沫"
+    },
+    {
+      "key": "Player to Object",
+      "value": "玩家到对象"
+    },
+    {
+      "key": "Please note that cutout can be EXTREMELY expensive on mobile platforms, and it is HIGHLY recommended to avoid using it there.",
+      "value": "请注意，镂空效果在移动平台上可能产生较高的性能开销，强烈建议不要在移动平台上使用。"
+    },
+    {
+      "key": "Please note that due to lightmaps being atlased, manipulating their uvs often reveals visual artifacts, and is often not recommended. Be sure to check for artifacts if using this option.",
+      "value": "请注意，光照贴图经过图集化处理，修改 UV 通常会产生视觉伪影，因此一般不建议这样做。如果使用此选项，请务必检查是否出现伪影。"
+    },
+    {
+      "key": "Please note that for full lighting support you need to enable the various lighting options at the bottom of the particle system 'Renderer' tab.",
+      "value": "请注意，要获得完整的照明支持，您需要启用粒子系统“渲染器”选项卡底部的各种照明选项。"
+    },
+    {
+      "key": "Please note that when the material is opaque only UV distortion is functional.",
+      "value": "请注意，当材质不透明时，只有 UV 失真起作用。"
+    },
+    {
+      "key": "Point 1",
+      "value": "点 1"
+    },
+    {
+      "key": "Point 2",
+      "value": "点 2"
+    },
+    {
+      "key": "Point Shadows",
+      "value": "点光源阴影"
+    },
+    {
+      "key": "Point Toon Ramp",
+      "value": "点光源卡通色阶"
+    },
+    {
+      "key": "Polar",
+      "value": "极坐标"
+    },
+    {
+      "key": "Position",
+      "value": "位置"
+    },
+    {
+      "key": "Position Rounding",
+      "value": "位置取整"
+    },
+    {
+      "key": "Post Filtering",
+      "value": "后置滤镜"
+    },
+    {
+      "key": "Post Processing",
+      "value": "后处理"
+    },
+    {
+      "key": "Power",
+      "value": "强度"
+    },
+    {
+      "key": "Precision",
+      "value": "精度"
+    },
+    {
+      "key": "Premultiplied",
+      "value": "预乘透明"
+    },
+    {
+      "key": "Preview",
+      "value": "预览"
+    },
+    {
+      "key": "Primary",
+      "value": "主"
+    },
+    {
+      "key": "Primary Emission",
+      "value": "主自发光"
+    },
+    {
+      "key": "Primary Layer",
+      "value": "主层"
+    },
+    {
+      "key": "Primary Maps",
+      "value": "主贴图"
+    },
+    {
+      "key": "Primary Matcap",
+      "value": "主 Matcap"
+    },
+    {
+      "key": "Primary Textures",
+      "value": "主贴图"
+    },
+    {
+      "key": "Primary Wrap/Filter Settings",
+      "value": "主环绕/滤镜设置"
+    },
+    {
+      "key": "Puddle Blend Threshold",
+      "value": "水洼混合阈值"
+    },
+    {
+      "key": "Puddle Density",
+      "value": "水坑密度"
+    },
+    {
+      "key": "Puddle Height Blend",
+      "value": "水洼高度混合"
+    },
+    {
+      "key": "Puddle Map",
+      "value": "水坑贴图"
+    },
+    {
+      "key": "Puddle Ripple Density",
+      "value": "水洼涟漪密度"
+    },
+    {
+      "key": "Puddle Ripple Size",
+      "value": "水洼涟漪大小"
+    },
+    {
+      "key": "Puddle Size",
+      "value": "水坑尺寸"
+    },
+    {
+      "key": "Puddle Speed",
+      "value": "水坑速度"
+    },
+    {
+      "key": "Puddle Strength",
+      "value": "水坑强度"
+    },
+    {
+      "key": "Puddle Tint",
+      "value": "水洼色调"
+    },
+    {
+      "key": "Puddles",
+      "value": "水洼"
+    },
+    {
+      "key": "Pulse",
+      "value": "脉冲"
+    },
+    {
+      "key": "Pulse Remap",
+      "value": "脉冲重映射"
+    },
+    {
+      "key": "Pulse Sharpness",
+      "value": "脉冲锐度"
+    },
+    {
+      "key": "Pulse Speed",
+      "value": "脉冲速度"
+    },
+    {
+      "key": "Pulse Strength",
+      "value": "脉冲强度"
+    },
+    {
+      "key": "Pulse Width",
+      "value": "脉冲宽度"
+    },
+    {
+      "key": "Pulses the strength of the emission using the selected waveform.",
+      "value": "使用选定的波形脉冲自发光的强度。"
+    },
+    {
+      "key": "RGB Matrix Texture",
+      "value": "RGB 矩阵贴图"
+    },
+    {
+      "key": "RGB Multiplier",
+      "value": "RGB 倍率"
+    },
+    {
+      "key": "Radial",
+      "value": "径向"
+    },
+    {
+      "key": "Radius",
+      "value": "半径"
+    },
+    {
+      "key": "Rain",
+      "value": "雨水"
+    },
+    {
+      "key": "Rain Angle Mask",
+      "value": "雨水角度遮罩"
+    },
+    {
+      "key": "Rain Mask",
+      "value": "雨的遮罩"
+    },
+    {
+      "key": "Rain Texture Sheet",
+      "value": "雨序列帧图集"
+    },
+    {
+      "key": "Rain Texture Sheet Columns",
+      "value": "雨序列帧列数"
+    },
+    {
+      "key": "Rain Texture Sheet Rows",
+      "value": "雨序列帧行数"
+    },
+    {
+      "key": "Ramp",
+      "value": "渐变"
+    },
+    {
+      "key": "Ramp 1",
+      "value": "渐变 1"
+    },
+    {
+      "key": "Ramp 2",
+      "value": "渐变 2"
+    },
+    {
+      "key": "Ramp Blend",
+      "value": "渐变混合"
+    },
+    {
+      "key": "Random Hue",
+      "value": "随机色调"
+    },
+    {
+      "key": "Random Offset",
+      "value": "随机偏移"
+    },
+    {
+      "key": "Randomly offsets UVs on a per-particle basis.",
+      "value": "在每个粒子的基础上随机偏移 UVs。"
+    },
+    {
+      "key": "Range",
+      "value": "范围"
+    },
+    {
+      "key": "Realtime",
+      "value": "实时"
+    },
+    {
+      "key": "Realtime Light",
+      "value": "实时光照"
+    },
+    {
+      "key": "Realtime Light Only",
+      "value": "仅实时光照"
+    },
+    {
+      "key": "Realtime Shadows",
+      "value": "实时阴影"
+    },
+    {
+      "key": "Reapply Outline Configuration",
+      "value": "重新应用描边配置"
+    },
+    {
+      "key": "Rebakes the maps when something that affects them changes.",
+      "value": "影响贴图的内容发生变化时，自动重新烘焙。"
+    },
+    {
+      "key": "Red",
+      "value": "红"
+    },
+    {
+      "key": "Red Channel",
+      "value": "红色通道"
+    },
+    {
+      "key": "Red Inversion",
+      "value": "红色反转"
+    },
+    {
+      "key": "Red Saturation",
+      "value": "红色饱和度"
+    },
+    {
+      "key": "Red:\tBasic Rim\nGreen:\tEnvironment Rim\nBlue:\tRefraction\nAlpha:\tSpecular Blend",
+      "value": "红色：\t基础边缘光\n绿色：\t环境边缘光\n蓝色：\t折射\nAlpha：\t高光混合"
+    },
+    {
+      "key": "Red:\tEmission\nGreen:\tEmission Pulse\nBlue:\tFiltering\nAlpha:\tOutline Thickness",
+      "value": "红色：\t自发光\n绿色：\t自发光脉冲\n蓝色：\t滤镜\nAlpha：\t描边厚度"
+    },
+    {
+      "key": "Red:\tReflections\nGreen:\tSpecular\nBlue:\tPrimary Matcap\nAlpha:\tSecondary Matcap",
+      "value": "红色：\t反射\n绿色：\t高光\n蓝色：\t主 Matcap\nAlpha：\t次 Matcap"
+    },
+    {
+      "key": "Red:\tShadows\nGreen:\tDiffuse Shading\nBlue:\tSubsurface\nAlpha:\tDetail Maps",
+      "value": "红色：\t阴影\n绿色：\t漫反射着色\n蓝色：\t次表面\nAlpha：\t细节贴图"
+    },
+    {
+      "key": "Reference Value",
+      "value": "参考值"
+    },
+    {
+      "key": "Refinement Steps",
+      "value": "细化步数"
+    },
+    {
+      "key": "Reflection Mask",
+      "value": "反射遮罩"
+    },
+    {
+      "key": "Reflections",
+      "value": "反射"
+    },
+    {
+      "key": "Reflections and specular will be calculated using the mesh normals, and shadows will be calculated using normal maps.",
+      "value": "反射和高光将使用网格法线计算，阴影将使用法线贴图计算。"
+    },
+    {
+      "key": "Refraction",
+      "value": "折射"
+    },
+    {
+      "key": "Refraction Mask",
+      "value": "折射遮罩"
+    },
+    {
+      "key": "Refraction Strength",
+      "value": "折射强度"
+    },
+    {
+      "key": "Refraction strength for normal maps and rain.",
+      "value": "法线贴图和雨的折射强度。"
+    },
+    {
+      "key": "Remap",
+      "value": "重映射"
+    },
+    {
+      "key": "Remove Inner Shading",
+      "value": "移除内部着色"
+    },
+    {
+      "key": "Render Queue Offset",
+      "value": "渲染队列偏移"
+    },
+    {
+      "key": "Render Queue:",
+      "value": "渲染队列："
+    },
+    {
+      "key": "Render Settings",
+      "value": "渲染设置"
+    },
+    {
+      "key": "Replace",
+      "value": "替换"
+    },
+    {
+      "key": "Requires Occlusion Map",
+      "value": "需要环境光遮蔽贴图"
+    },
+    {
+      "key": "Requires Opaque, Cutout, or Dithered blending mode to function.",
+      "value": "需要不透明、剪切或抖动混合模式才能运行。"
+    },
+    {
+      "key": "Requires non-opaque blending mode to function.",
+      "value": "需要非不透明混合模式才能运行。"
+    },
+    {
+      "key": "Reset",
+      "value": "重置"
+    },
+    {
+      "key": "Reset ",
+      "value": "重置 "
+    },
+    {
+      "key": "Reset all properties in this tab to their default values.",
+      "value": "将此选项卡中的所有属性重置为其默认值。"
+    },
+    {
+      "key": "Reverse Saw",
+      "value": "反向锯齿波"
+    },
+    {
+      "key": "Revert",
+      "value": "还原"
+    },
+    {
+      "key": "Rim",
+      "value": "边缘光"
+    },
+    {
+      "key": "Rim Blend",
+      "value": "边缘光混合"
+    },
+    {
+      "key": "Rim Brightness",
+      "value": "边缘光亮度"
+    },
+    {
+      "key": "Rim Color",
+      "value": "边缘光颜色"
+    },
+    {
+      "key": "Rim Light",
+      "value": "边缘光"
+    },
+    {
+      "key": "Rim Mask",
+      "value": "边缘光遮罩"
+    },
+    {
+      "key": "Rim Width",
+      "value": "边缘光宽度"
+    },
+    {
+      "key": "Ripple Density",
+      "value": "涟漪密度"
+    },
+    {
+      "key": "Ripple Grid",
+      "value": "涟漪网格"
+    },
+    {
+      "key": "Ripple Size",
+      "value": "涟漪尺寸"
+    },
+    {
+      "key": "Ripples",
+      "value": "涟漪"
+    },
+    {
+      "key": "Rotate With Light",
+      "value": "随光照旋转"
+    },
+    {
+      "key": "Rotation",
+      "value": "旋转"
+    },
+    {
+      "key": "Rotation Offset",
+      "value": "旋转偏移"
+    },
+    {
+      "key": "Rotation Speed",
+      "value": "旋转速度"
+    },
+    {
+      "key": "Roughness",
+      "value": "粗糙度"
+    },
+    {
+      "key": "Roughness Blend",
+      "value": "粗糙度混合"
+    },
+    {
+      "key": "Roughness Channel",
+      "value": "粗糙度通道"
+    },
+    {
+      "key": "Roughness Filter",
+      "value": "粗糙度滤镜"
+    },
+    {
+      "key": "Roughness Map",
+      "value": "粗糙度贴图"
+    },
+    {
+      "key": "Roughness Multiplier",
+      "value": "粗糙度倍率"
+    },
+    {
+      "key": "Roughness Source",
+      "value": "粗糙度来源"
+    },
+    {
+      "key": "Roughness Strength",
+      "value": "粗糙度强度"
+    },
+    {
+      "key": "Rounding",
+      "value": "取整"
+    },
+    {
+      "key": "Rows (Y)",
+      "value": "行（Y）"
+    },
+    {
+      "key": "SCREEN FX",
+      "value": "屏幕特效"
+    },
+    {
+      "key": "SSR Noise Texture",
+      "value": "SSR 噪波贴图"
+    },
+    {
+      "key": "SSR requires a render queue of 2501 or above to function correctly.",
+      "value": "SSR 需要 2501 或更高的渲染队列才能正常运行。"
+    },
+    {
+      "key": "STANDARD",
+      "value": "标准"
+    },
+    {
+      "key": "Safe Zone",
+      "value": "安全区"
+    },
+    {
+      "key": "Sample Blending",
+      "value": "采样混合"
+    },
+    {
+      "key": "Samples",
+      "value": "采样"
+    },
+    {
+      "key": "Samples lightmaps using bicubic filtering to hide aliasing on shadows. Provides a smooth gradient on otherwise low resolution shadows.",
+      "value": "使用双三次滤镜对光照贴图进行采样以隐藏阴影上的锯齿。为原本低分辨率的阴影提供平滑的渐变。"
+    },
+    {
+      "key": "Sampling Mode",
+      "value": "采样模式"
+    },
+    {
+      "key": "Saturation",
+      "value": "饱和度"
+    },
+    {
+      "key": "Saturation Range",
+      "value": "饱和度范围"
+    },
+    {
+      "key": "Saw",
+      "value": "锯齿波"
+    },
+    {
+      "key": "Scale",
+      "value": "缩放"
+    },
+    {
+      "key": "Scale by Lifetime",
+      "value": "按生命周期缩放"
+    },
+    {
+      "key": "Scale the brightness of the cubemap reflections with the lighting in the environment.",
+      "value": "根据环境中的光照缩放立方体贴图反射的亮度。"
+    },
+    {
+      "key": "Scales all of the wetness effects at once.",
+      "value": "统一调整所有湿润效果的强度。"
+    },
+    {
+      "key": "Scales all of the wetness effects on every layer.",
+      "value": "统一调整所有图层的湿润效果强度。"
+    },
+    {
+      "key": "Scales all of the wetness effects on this layer.",
+      "value": "统一调整当前图层的湿润效果强度。"
+    },
+    {
+      "key": "Scales the mip level to prevent the surface from getting clipped to nothing after a certain distance.",
+      "value": "缩放 mip 级别以防止表面在一定距离后被剪裁为零。"
+    },
+    {
+      "key": "Scales the water's roughness for these lights' reflections.",
+      "value": "调节水面反射这些光源时使用的粗糙度。"
+    },
+    {
+      "key": "Scan Lines",
+      "value": "扫描线"
+    },
+    {
+      "key": "Scene not saved",
+      "value": "场景未保存"
+    },
+    {
+      "key": "Screen",
+      "value": "滤色"
+    },
+    {
+      "key": "Screen Space Reflections",
+      "value": "屏幕空间反射"
+    },
+    {
+      "key": "Screen Space Reflections create reflections on surfaces based on what's visible on screen.",
+      "value": "屏幕空间反射根据屏幕上的可见内容在表面上创建反射。"
+    },
+    {
+      "key": "Screenspace",
+      "value": "屏幕空间"
+    },
+    {
+      "key": "Scroll Speed",
+      "value": "滚动速度"
+    },
+    {
+      "key": "Scrolling",
+      "value": "滚动"
+    },
+    {
+      "key": "Second Hand",
+      "value": "秒针"
+    },
+    {
+      "key": "Secondary",
+      "value": "次级"
+    },
+    {
+      "key": "Secondary Color",
+      "value": "次级颜色"
+    },
+    {
+      "key": "Secondary Emission",
+      "value": "次级自发光"
+    },
+    {
+      "key": "Secondary Layer",
+      "value": "次级层"
+    },
+    {
+      "key": "Secondary Matcap",
+      "value": "次级 Matcap"
+    },
+    {
+      "key": "Secondary unshaded base color (RGB)",
+      "value": "次要无阴影基础颜色 (RGB)"
+    },
+    {
+      "key": "Separate",
+      "value": "分离"
+    },
+    {
+      "key": "Separate Texture",
+      "value": "独立贴图"
+    },
+    {
+      "key": "Separate texture for handling opacity. Black is transparent, white is opaque.",
+      "value": "用于处理不透明度的单独贴图。黑色是透明，白色是不透明。"
+    },
+    {
+      "key": "Separated:\nAll textures are separate and sampled individually. Samples occlusion from the red channel, roughness from the green channel, metallic from the blue channel, and height from the alpha channel.\n\nPacked:\nPBR textures are packed into a single texture sample to improve performance and file size.\n\nSpecular:\nUses a specular map workflow to define specular reflection color/tint and smoothness/roughness instead of metallic.",
+      "value": "分开：\n所有贴图都是分开的并单独采样。从红色通道采样遮挡，从绿色通道采样粗糙度，从蓝色通道采样金属，从 alpha 通道采样高度。\n\n打包：\nPBR 贴图被打包到单个贴图样本中，以提高性能和文件大小。\n\n反射：\n使用反射贴图工作流程来定义反射颜色/色调和平滑度/粗糙度而不是金属度。"
+    },
+    {
+      "key": "Shade",
+      "value": "阴影"
+    },
+    {
+      "key": "Shader Variant",
+      "value": "着色器变体"
+    },
+    {
+      "key": "Shading",
+      "value": "着色"
+    },
+    {
+      "key": "Shading Model",
+      "value": "着色模型"
+    },
+    {
+      "key": "Shadow Mask",
+      "value": "阴影遮罩"
+    },
+    {
+      "key": "Shadow Strength",
+      "value": "阴影强度"
+    },
+    {
+      "key": "Shadow Texture",
+      "value": "阴影贴图"
+    },
+    {
+      "key": "Shadows",
+      "value": "阴影"
+    },
+    {
+      "key": "Shake",
+      "value": "震动"
+    },
+    {
+      "key": "Shake ",
+      "value": "震动 "
+    },
+    {
+      "key": "Shape",
+      "value": "形状"
+    },
+    {
+      "key": "Sharp Highlights",
+      "value": "锐利高光"
+    },
+    {
+      "key": "Sharpens reflections at points of contact between box reflection probe bounds and geometry.",
+      "value": "锐化盒反射探针边界和几何体之间接触点处的反射。"
+    },
+    {
+      "key": "Sharpness",
+      "value": "锐度"
+    },
+    {
+      "key": "Shatter Culling",
+      "value": "破碎剔除"
+    },
+    {
+      "key": "Shift Speed",
+      "value": "偏移速度"
+    },
+    {
+      "key": "Shift X",
+      "value": "偏移 X"
+    },
+    {
+      "key": "Shift Y",
+      "value": "偏移 Y"
+    },
+    {
+      "key": "Shoaling",
+      "value": "浅水增幅"
+    },
+    {
+      "key": "Shore Fix",
+      "value": "岸边修正"
+    },
+    {
+      "key": "Shoreline",
+      "value": "岸线"
+    },
+    {
+      "key": "Shoreline Map",
+      "value": "岸线贴图"
+    },
+    {
+      "key": "Show in Camera",
+      "value": "在相机中显示"
+    },
+    {
+      "key": "Simple",
+      "value": "简化"
+    },
+    {
+      "key": "Simplex",
+      "value": "单纯形噪声"
+    },
+    {
+      "key": "Sin",
+      "value": "正弦波"
+    },
+    {
+      "key": "Sine",
+      "value": "正弦波"
+    },
+    {
+      "key": "Size",
+      "value": "尺寸"
+    },
+    {
+      "key": "Sky View",
+      "value": "天空视野"
+    },
+    {
+      "key": "Skyrim Cheese Wheel Hall of Fame",
+      "value": "天际奶酪轮名人堂"
+    },
+    {
+      "key": "Smooth",
+      "value": "平滑"
+    },
+    {
+      "key": "Smooth Attenuation",
+      "value": "平滑衰减"
+    },
+    {
+      "key": "Smooth With Normal Map",
+      "value": "用法线贴图平滑"
+    },
+    {
+      "key": "Smoothens the edges of the noise patches.",
+      "value": "平滑噪波斑块的边缘。"
+    },
+    {
+      "key": "Smoothing",
+      "value": "平滑"
+    },
+    {
+      "key": "Smoothness",
+      "value": "平滑度"
+    },
+    {
+      "key": "Smoothness Channel",
+      "value": "平滑度通道"
+    },
+    {
+      "key": "Smoothness Filter",
+      "value": "平滑度滤镜"
+    },
+    {
+      "key": "Smoothness Mode",
+      "value": "平滑度模式"
+    },
+    {
+      "key": "Smoothness Source",
+      "value": "平滑度来源"
+    },
+    {
+      "key": "Smoothness Strength",
+      "value": "平滑度强度"
+    },
+    {
+      "key": "Smoothstep",
+      "value": "平滑过渡"
+    },
+    {
+      "key": "Snell's Window",
+      "value": "斯涅尔窗"
+    },
+    {
+      "key": "Sobel Filter",
+      "value": "Sobel 滤镜"
+    },
+    {
+      "key": "Soft Additive",
+      "value": "柔和加法混合"
+    },
+    {
+      "key": "Softening",
+      "value": "柔化"
+    },
+    {
+      "key": "Source",
+      "value": "来源"
+    },
+    {
+      "key": "Source Blend Op",
+      "value": "源混合操作"
+    },
+    {
+      "key": "Spacing",
+      "value": "间距"
+    },
+    {
+      "key": "Special Features",
+      "value": "特殊功能"
+    },
+    {
+      "key": "Specular",
+      "value": "高光"
+    },
+    {
+      "key": "Specular (Alpha Smoothness)",
+      "value": "高光（Alpha 存储平滑度）"
+    },
+    {
+      "key": "Specular Alpha",
+      "value": "高光贴图的 Alpha"
+    },
+    {
+      "key": "Specular Antialiasing",
+      "value": "高光抗锯齿"
+    },
+    {
+      "key": "Specular Blend",
+      "value": "高光混合"
+    },
+    {
+      "key": "Specular Blend Mask",
+      "value": "高光混合遮罩"
+    },
+    {
+      "key": "Specular Color",
+      "value": "高光颜色"
+    },
+    {
+      "key": "Specular Highlights",
+      "value": "高光"
+    },
+    {
+      "key": "Specular Map",
+      "value": "高光贴图"
+    },
+    {
+      "key": "Specular Mask",
+      "value": "高光遮罩"
+    },
+    {
+      "key": "Specular Occlusion",
+      "value": "高光遮蔽"
+    },
+    {
+      "key": "Specular highlights derived from VRC Light Volumes.",
+      "value": "高光源自 VRC Light Volumes。"
+    },
+    {
+      "key": "Specular highlights derived from VRC Light Volumes.\n\nCombined:\nOne highlight for all the lights.\n\nPer Light:\nA highlight for each light. Costs more.",
+      "value": "根据 VRC Light Volumes 生成高光。\n\n合并\n所有光源共用一个高光。\n\n按光源\n每个光源分别生成高光，开销更高。"
+    },
+    {
+      "key": "Specularity",
+      "value": "高光"
+    },
+    {
+      "key": "Specularity Tint",
+      "value": "高光色调"
+    },
+    {
+      "key": "Speed",
+      "value": "速度"
+    },
+    {
+      "key": "Speed X",
+      "value": "速度 X"
+    },
+    {
+      "key": "Speed Y",
+      "value": "速度 Y"
+    },
+    {
+      "key": "Speed of the pulsing effect",
+      "value": "脉冲效应的速度"
+    },
+    {
+      "key": "Sphere",
+      "value": "球形"
+    },
+    {
+      "key": "Spherical Harmonics",
+      "value": "球谐光照"
+    },
+    {
+      "key": "Spot Shadows",
+      "value": "聚光灯阴影"
+    },
+    {
+      "key": "Spot Toon Ramp",
+      "value": "聚光灯卡通色阶"
+    },
+    {
+      "key": "Spread",
+      "value": "扩散"
+    },
+    {
+      "key": "Sprite Sheet",
+      "value": "精灵图集"
+    },
+    {
+      "key": "Square",
+      "value": "方波"
+    },
+    {
+      "key": "Standard",
+      "value": "标准"
+    },
+    {
+      "key": "Start Position",
+      "value": "起始位置"
+    },
+    {
+      "key": "Starting Width",
+      "value": "起始宽度"
+    },
+    {
+      "key": "Static Direction",
+      "value": "静态方向"
+    },
+    {
+      "key": "Static Rotation",
+      "value": "静态旋转"
+    },
+    {
+      "key": "Stencil",
+      "value": "模板"
+    },
+    {
+      "key": "Stencil Mode",
+      "value": "模板模式"
+    },
+    {
+      "key": "Stencil Reference",
+      "value": "模板参考值"
+    },
+    {
+      "key": "Stepping",
+      "value": "步进"
+    },
+    {
+      "key": "Steps",
+      "value": "步数"
+    },
+    {
+      "key": "Stochastic",
+      "value": "随机采样"
+    },
+    {
+      "key": "Stochastic Sampling",
+      "value": "随机采样"
+    },
+    {
+      "key": "Stochastic Sharpness",
+      "value": "随机采样锐度"
+    },
+    {
+      "key": "Strength",
+      "value": "强度"
+    },
+    {
+      "key": "Strength Multiplier",
+      "value": "强度倍率"
+    },
+    {
+      "key": "Strength in Gradient",
+      "value": "渐变强度"
+    },
+    {
+      "key": "Strength of realtime GI.",
+      "value": "实时 GI 的强度。"
+    },
+    {
+      "key": "Strength of realtime point and spotlights.",
+      "value": "实时点和聚光灯的强度。"
+    },
+    {
+      "key": "Strength of the audio link effect.",
+      "value": "audio link 效应的强度。"
+    },
+    {
+      "key": "Strength of the direct lighting from realtime lights.",
+      "value": "实时灯光的直接照明强度。"
+    },
+    {
+      "key": "Strength of the pulsing effect",
+      "value": "脉冲效应的强度"
+    },
+    {
+      "key": "Strength of vertex lights (aka non-important lights).",
+      "value": "顶点灯光（又称非重要灯光）的强度。"
+    },
+    {
+      "key": "Sub",
+      "value": "相减"
+    },
+    {
+      "key": "Subsurface",
+      "value": "次表面"
+    },
+    {
+      "key": "Subsurface Color",
+      "value": "次表面颜色"
+    },
+    {
+      "key": "Subsurface Mask",
+      "value": "次表面遮罩"
+    },
+    {
+      "key": "Subsurface Scattering",
+      "value": "次表面散射"
+    },
+    {
+      "key": "Subsurface Threshold",
+      "value": "次表面阈值"
+    },
+    {
+      "key": "Sun Glow",
+      "value": "日光光晕"
+    },
+    {
+      "key": "Sun Shadows",
+      "value": "日光阴影"
+    },
+    {
+      "key": "Sunlight Threshold",
+      "value": "日光阈值"
+    },
+    {
+      "key": "Sunlight shining through the crests of the waves.",
+      "value": "穿透波峰的阳光。"
+    },
+    {
+      "key": "Supersampling",
+      "value": "超级采样"
+    },
+    {
+      "key": "Support for the third party lightmapping software Bakery. See Bakery documentation for further details.",
+      "value": "支持第三方光照贴图工具 Bakery。更多信息请参阅 Bakery 文档。"
+    },
+    {
+      "key": "Surface",
+      "value": "表面"
+    },
+    {
+      "key": "Surface Fade",
+      "value": "表面渐隐"
+    },
+    {
+      "key": "Surface Tint",
+      "value": "表面色调"
+    },
+    {
+      "key": "Sway Strength",
+      "value": "摇摆强度"
+    },
+    {
+      "key": "Sway Threshold",
+      "value": "摇摆阈值"
+    },
+    {
+      "key": "Swizzle",
+      "value": "通道重排"
+    },
+    {
+      "key": "Symmetry",
+      "value": "对称"
+    },
+    {
+      "key": "TWO PASS GLASS",
+      "value": "双通道玻璃"
+    },
+    {
+      "key": "Takes an ambient occlusion map and inverts it to determine emission. This is the same technique used by bungie for the effect in Destiny.",
+      "value": "获取环境光遮蔽贴图并将其反转以确定自发光。这与 Bungie 在《命运》中使用的效果相同。"
+    },
+    {
+      "key": "Tessellation",
+      "value": "曲面细分"
+    },
+    {
+      "key": "Texture",
+      "value": "贴图"
+    },
+    {
+      "key": "Texture 0",
+      "value": "贴图 0"
+    },
+    {
+      "key": "Texture 1",
+      "value": "贴图 1"
+    },
+    {
+      "key": "Texture 2",
+      "value": "贴图 2"
+    },
+    {
+      "key": "Texture 3+",
+      "value": "贴图 3+"
+    },
+    {
+      "key": "Texture Coordinate Scale",
+      "value": "贴图坐标缩放"
+    },
+    {
+      "key": "Texture Coordinate Space",
+      "value": "贴图坐标空间"
+    },
+    {
+      "key": "Texture and simplex dissolve require a non-opaque blending mode to function.",
+      "value": "贴图溶解和 Simplex 溶解需要非不透明混合模式才能生效。"
+    },
+    {
+      "key": "Texture containing roughness, metallic, ambient occlusion and optional height maps in the RGBA channels.",
+      "value": "RGBA 通道中包含粗糙度、金属、环境光遮蔽和可选高度贴图的贴图。"
+    },
+    {
+      "key": "Textured Reflection",
+      "value": "纹理反射"
+    },
+    {
+      "key": "Textures",
+      "value": "贴图"
+    },
+    {
+      "key": "Textures:\nBlends two scrolling normal maps.\n\nFlipbook:\nPlays the frames of a normal map texture array in a loop.",
+      "value": "贴图\n混合两张滚动的法线贴图。\n\n序列帧\n循环播放法线贴图数组中的各帧。"
+    },
+    {
+      "key": "Thank you for your support, past and present!\n",
+      "value": "感谢您过去和现在的支持！\n"
+    },
+    {
+      "key": "The Fresnel effect changes the behavior of specularity (reflections and specular highlights) based on viewing angle. Reflections are more visible on surfaces when viewed from a sharp angle.",
+      "value": "菲涅耳效应会根据视角改变反射（环境反射和高光）的表现。从掠射角观察时，表面反射会更加明显。"
+    },
+    {
+      "key": "The RGB pixel layout pattern.",
+      "value": "RGB 像素布局图案。"
+    },
+    {
+      "key": "The base color texture that appears in mirrors.",
+      "value": "镜子中出现的基础颜色贴图。"
+    },
+    {
+      "key": "The brightness and color of the specular highlight will be calculated solely based on the strength and tint properties above, rather than the environment lighting in the scene.",
+      "value": "高光的亮度和颜色将仅根据上述强度和色调属性进行计算，而不是根据场景中的环境照明进行计算。"
+    },
+    {
+      "key": "The clock for everything that moves with time, like scrolling, flipbooks, pulses and waves.\n\nUnity:\nStarts when each player loads the world, so every player sees the animations at a different point.\n\nVRChat:\nVRChat's network time, which every player in the instance shares, so the animations line up for everyone. In the editor outside of play mode, this is Unity's time.\n\nAudioLink:\nAudioLink's copy of the same network time, which it moves on smoothly every frame. Without an AudioLink in the world this is VRChat's.\n\nVRChat and AudioLink start over every hour, where effects that don't loop a whole number of times an hour jump once.",
+      "value": "控制纹理滚动、序列帧、脉冲和波浪等动画使用的时钟。\n\nUnity\n从每位玩家载入世界时开始计时，玩家看到的动画进度可能不同。\n\nVRChat\n使用实例内共享的网络时间，让所有玩家看到相同的进度。编辑器未进入播放模式时使用 Unity 时间。\n\nAudioLink\n使用 AudioLink 每帧平滑更新的网络时间。世界中没有 AudioLink 时使用 VRChat 时间。\n\nVRChat 和 AudioLink 每小时重新计时。每小时循环次数不是整数的效果会在此时跳变一次。"
+    },
+    {
+      "key": "The color of the water itself: the fog, and the water the underside reflects outside Snell's window. Its alpha is how opaque the fog gets.",
+      "value": "水体本身的颜色，影响水雾和从水下看向斯涅尔窗外时水面反射的水色。Alpha 控制水雾的不透明度。"
+    },
+    {
+      "key": "The color white light turns after going Distance through the water. Real water takes out red first, then green, so what's deeper turns blue-green and darker.",
+      "value": "白光在水中经过指定距离后呈现的颜色。真实的水先吸收红光，再吸收绿光，因此越深处越偏蓝绿、越暗。"
+    },
+    {
+      "key": "The direction the gradient will be applied. Y will come from below, Z will come from the front or behind, and X will come from the left or right. These directions are based on the mesh root position.",
+      "value": "将应用渐变的方向。 Y 来自下方，Z 来自前方或后方，X 来自左侧或右侧。这些方向基于网格根位置。"
+    },
+    {
+      "key": "The distance from the edge of the screen at which screenspace reflections will fade out. This helps mask edges where there is no screen information.",
+      "value": "屏幕空间反射淡出时距屏幕边缘的距离。这有助于掩盖没有屏幕信息的边缘。"
+    },
+    {
+      "key": "The import settings of this texture will determine the wrap mode and filtering settings used across all textures other than those in the detail textures section.",
+      "value": "该贴图的导入设置将确定除细节贴图部分之外的所有贴图中使用的环绕模式和滤镜设置。"
+    },
+    {
+      "key": "The import settings of this texture will determine the wrap mode and filtering settings used for the textures in the detail textures section.",
+      "value": "该贴图的导入设置将决定细节贴图部分中贴图使用的环绕模式和滤镜设置。"
+    },
+    {
+      "key": "The lighting brightness threshold that determines when emission will be on or off.",
+      "value": "确定何时打开或关闭自发光的照明亮度阈值。"
+    },
+    {
+      "key": "The lightmap brightness range baked sunlight fades in across. Specular Occlusion treats the water as shaded at the min or darker and sunlit at the max or brighter.",
+      "value": "烘焙日光逐渐显现所对应的光照贴图亮度范围。高光遮蔽将低于或等于最小值的区域视为阴影，高于或等于最大值的区域视为阳光直射。"
+    },
+    {
+      "key": "The main texture, used to drive the emission.",
+      "value": "主要贴图，用于驱动自发光。"
+    },
+    {
+      "key": "The most samples the blur takes. Weaker or more distant blurs take only as many as they need, so higher values only cost more when the blur is big on screen.",
+      "value": "模糊采样数上限。较弱或较远的模糊会减少采样，只有屏幕上的模糊范围较大时，提高此值才会产生更多开销。"
+    },
+    {
+      "key": "The position on the chosen axis that the gradient will start, measured by the distance from the mesh origin.",
+      "value": "所选轴上渐变开始的位置，通过距网格原点的距离来测量。"
+    },
+    {
+      "key": "The value + and - the threshold value where emission will begin to fade off or on.",
+      "value": "值+和-自发光将开始淡出或开启的阈值。"
+    },
+    {
+      "key": "The water whose Wetness Map the surface reads. Only waters with Wetness on show here.",
+      "value": "选择表面要读取其湿润度贴图的水体。这里只列出已开启湿润度的水体。"
+    },
+    {
+      "key": "Thickness",
+      "value": "厚度"
+    },
+    {
+      "key": "Thickness Map",
+      "value": "厚度贴图"
+    },
+    {
+      "key": "This both causes and fixes issues with backfaces appearing black when lightmapped. It appears to be random which way it goes. We love Unity.",
+      "value": "这会导致并修复光照贴图时背面显示为黑色的问题。它的走向似乎是随机的。我们喜欢 Unity。"
+    },
+    {
+      "key": "This texture is marked as sRGB, but should be linear.",
+      "value": "该贴图标记为 sRGB，但应该是线性的。"
+    },
+    {
+      "key": "This texture is not marked as a normal map.",
+      "value": "该贴图未标记为法线贴图。"
+    },
+    {
+      "key": "This value will be the portion of indirect lighting used for direct lighting calculations.",
+      "value": "该值将是用于直接照明计算的间接照明部分。"
+    },
+    {
+      "key": "This value will be the portion of indirect lighting used for indirect lighting calculations.",
+      "value": "该值将是用于间接照明计算的间接照明部分。"
+    },
+    {
+      "key": "Threshold",
+      "value": "阈值"
+    },
+    {
+      "key": "Threshold Blend",
+      "value": "阈值混合"
+    },
+    {
+      "key": "Threshold for alpha cutoff",
+      "value": "alpha 截止阈值"
+    },
+    {
+      "key": "Time Source",
+      "value": "时间来源"
+    },
+    {
+      "key": "Tint",
+      "value": "色调"
+    },
+    {
+      "key": "Tint Clamp",
+      "value": "色调限制"
+    },
+    {
+      "key": "Tints the outline with the base color texture. This will also enable the emission map if Apply Emission is checked.",
+      "value": "使用基础颜色贴图对描边进行着色。如果选中应用自发光，这也将启用自发光贴图。"
+    },
+    {
+      "key": "Toon",
+      "value": "卡通"
+    },
+    {
+      "key": "Toon Ramp",
+      "value": "卡通色阶"
+    },
+    {
+      "key": "Transition",
+      "value": "过渡"
+    },
+    {
+      "key": "Transparent",
+      "value": "透明"
+    },
+    {
+      "key": "Treble",
+      "value": "高频"
+    },
+    {
+      "key": "Triangle",
+      "value": "三角波"
+    },
+    {
+      "key": "Triangle Offset",
+      "value": "三角形偏移"
+    },
+    {
+      "key": "Trilinear filtering is required, and aniso is recommended.",
+      "value": "请启用三线性过滤，建议同时开启各向异性过滤。"
+    },
+    {
+      "key": "Triplanar",
+      "value": "三平面"
+    },
+    {
+      "key": "Triplanar ",
+      "value": "三平面 "
+    },
+    {
+      "key": "Triplanar Coordinates",
+      "value": "三平面坐标"
+    },
+    {
+      "key": "Triplanar Distortion",
+      "value": "三平面扭曲"
+    },
+    {
+      "key": "Turning this on adds a Wetness tab to Standard and Splat Mapping materials. Turn Wetness on in each material that should get wet.",
+      "value": "开启后，Standard 和 Splat Mapping 材质会显示“湿润度”分组。请在每个需要被水打湿的材质中也开启“湿润度”。"
+    },
+    {
+      "key": "Type",
+      "value": "类型"
+    },
+    {
+      "key": "UBER OUTLINE",
+      "value": "UBER 描边"
+    },
+    {
+      "key": "UV Distortion",
+      "value": "UV 扭曲"
+    },
+    {
+      "key": "UV Distortion ",
+      "value": "UV 扭曲 "
+    },
+    {
+      "key": "UV Manipulation",
+      "value": "UV 操作"
+    },
+    {
+      "key": "UV Mode",
+      "value": "UV 模式"
+    },
+    {
+      "key": "UV Set",
+      "value": "UV 集"
+    },
+    {
+      "key": "UV:\nUses the regular UVs baked into the mesh data.\n\nWorld:\nUses the world space coordinates of the mesh as UVs",
+      "value": "UV：\n使用烘焙到网格数据中的常规 UVs。\n\n世界：\n使用网格的世界空间坐标为 UVs"
+    },
+    {
+      "key": "UV:\nUses the regular UVs baked into the mesh data. Waves are applied in object space and will scale with the mesh.\n\nWorld:\nUses the world space coordinates of the mesh as UVs. Waves are also calculated in world space, so they line up across separate meshes and aren't affected by the scale of the object. Scaled up meshes need more vertices to hold the same wave detail.",
+      "value": "UV\n使用网格原有的 UV。波浪在物体空间计算，随网格一起缩放。\n\n世界\n使用网格的世界坐标作为 UV。波浪也在世界空间中计算，不同网格上的波浪能够对齐，且不受物体缩放影响。放大网格后，需要更多顶点才能保持相同的波浪细节。"
+    },
+    {
+      "key": "Underwater",
+      "value": "水下"
+    },
+    {
+      "key": "Underwater Fade",
+      "value": "水下渐隐"
+    },
+    {
+      "key": "Underwater Range",
+      "value": "水下范围"
+    },
+    {
+      "key": "Underwater Shade",
+      "value": "水下阴影"
+    },
+    {
+      "key": "Underwater Sun Glow",
+      "value": "水下日光光晕"
+    },
+    {
+      "key": "Underwater Sun Glow Occlusion",
+      "value": "水下日光光晕遮蔽"
+    },
+    {
+      "key": "Unity Scene Fog",
+      "value": "Unity 场景雾"
+    },
+    {
+      "key": "Unity Standard:\nDefault unity standard shading style.\n\nGoogle Filament:\nA shading model developed by Google, primarily characterized by its handling of specular occlusion, and the less intense fresnel in its specular reflections.",
+      "value": "Unity 标准：\n默认的 Unity 标准着色样式。\n\nGoogle Filament：\n由 Google 开发的着色模型，主要特点是对高光遮蔽的处理，以及反射中的菲涅耳强度较低。"
+    },
+    {
+      "key": "Unlit",
+      "value": "无光照"
+    },
+    {
+      "key": "Unlock ",
+      "value": "解锁 "
+    },
+    {
+      "key": "Unshaded base color (RGB) and transparency (A)",
+      "value": "无阴影基础颜色 (RGB) 和透明度 (A)"
+    },
+    {
+      "key": "Unshaded base color.",
+      "value": "无阴影的基础颜色。"
+    },
+    {
+      "key": "Upper Mids",
+      "value": "中高频"
+    },
+    {
+      "key": "Use Alpha",
+      "value": "使用 Alpha"
+    },
+    {
+      "key": "Use Global Falloff",
+      "value": "使用全局衰减"
+    },
+    {
+      "key": "Use Height Map",
+      "value": "使用高度贴图"
+    },
+    {
+      "key": "Use Roughness",
+      "value": "使用粗糙度"
+    },
+    {
+      "key": "Use Zoom Falloff",
+      "value": "使用缩放衰减"
+    },
+    {
+      "key": "Use smoothness maps/values instead of roughness.",
+      "value": "使用平滑度图/值而不是粗糙度。"
+    },
+    {
+      "key": "Uses a different method of calculating Spherical Harmonics shading",
+      "value": "使用不同的方法计算球面谐波着色"
+    },
+    {
+      "key": "Uses an inverted copy of the base color texture to determine outline tint.",
+      "value": "使用底色贴图的反转副本来确定描边色调。"
+    },
+    {
+      "key": "Uses parallax occlusion mapping to simulate detailed 3d geometry on a surface.",
+      "value": "使用视差环境光遮蔽贴图来模拟表面上的详细 3D 几何形状。"
+    },
+    {
+      "key": "Uses the alpha and UVs of the decal base color for blending and sampling these textures.",
+      "value": "使用贴花基础颜色的 Alpha 和 UVs 来混合和采样这些贴图。"
+    },
+    {
+      "key": "Uses the camera depth texture to keep sharp objects in front of the blur from smearing a blurred halo around themselves. Only opaque objects are in the depth texture, and it adds a texture read to every sample.",
+      "value": "使用相机深度贴图，避免模糊区域前方的清晰物体周围出现光晕。深度贴图仅包含不透明物体，每次采样会多读取一次贴图。"
+    },
+    {
+      "key": "Uses uvs to generate pseudo-random positions for sampling to alleviate tiling artifacts. 3 samples per texture.",
+      "value": "使用 uvs 生成伪随机位置进行采样，以减轻平铺伪影。每个贴图 3 个样本。"
+    },
+    {
+      "key": "VRC Handheld Camera",
+      "value": "VRChat 手持相机"
+    },
+    {
+      "key": "Variation",
+      "value": "变化量"
+    },
+    {
+      "key": "Vertex Base Color",
+      "value": "顶点基础颜色"
+    },
+    {
+      "key": "Vertex Color",
+      "value": "顶点颜色"
+    },
+    {
+      "key": "Vertex Color Alpha",
+      "value": "顶点颜色的 Alpha"
+    },
+    {
+      "key": "Vertex Color Thickness",
+      "value": "顶点颜色厚度"
+    },
+    {
+      "key": "Vertex Intensity",
+      "value": "顶点强度"
+    },
+    {
+      "key": "Vertex Manipulation",
+      "value": "顶点操作"
+    },
+    {
+      "key": "Vertex Manipulation ",
+      "value": "顶点操作 "
+    },
+    {
+      "key": "Vertex Manipulation Mask",
+      "value": "顶点操作遮罩"
+    },
+    {
+      "key": "Vision Radius",
+      "value": "视野半径"
+    },
+    {
+      "key": "Visualize",
+      "value": "可视化"
+    },
+    {
+      "key": "Volumetric Lighting",
+      "value": "体积光"
+    },
+    {
+      "key": "Voronoi",
+      "value": "沃罗诺伊噪声"
+    },
+    {
+      "key": "WATER",
+      "value": "水体"
+    },
+    {
+      "key": "Warp Scale",
+      "value": "扭曲缩放"
+    },
+    {
+      "key": "Warp Speed",
+      "value": "扭曲速度"
+    },
+    {
+      "key": "Warp Strength",
+      "value": "扭曲强度"
+    },
+    {
+      "key": "Water",
+      "value": "水体"
+    },
+    {
+      "key": "Water Map",
+      "value": "水体贴图"
+    },
+    {
+      "key": "Water Map Size",
+      "value": "水体贴图尺寸"
+    },
+    {
+      "key": "Water Mobile leaves out refraction, caustics, underwater, screen space reflections, LTCGI, AreaLit, wave warp and foam noise. Its depth effects take the water's depth from its water map.",
+      "value": "Water Mobile 不包含折射、焦散、水下效果、屏幕空间反射、LTCGI、AreaLit、波浪扭曲及泡沫噪波。深度效果从水体贴图读取水深。"
+    },
+    {
+      "key": "Waterline Volume",
+      "value": "水线体积"
+    },
+    {
+      "key": "Wave 1",
+      "value": "波浪 1"
+    },
+    {
+      "key": "Wave 2",
+      "value": "波浪 2"
+    },
+    {
+      "key": "Wave 3",
+      "value": "波浪 3"
+    },
+    {
+      "key": "Wave 4",
+      "value": "波浪 4"
+    },
+    {
+      "key": "Wave Flipbook",
+      "value": "波浪序列帧"
+    },
+    {
+      "key": "Wave Mask",
+      "value": "波浪遮罩"
+    },
+    {
+      "key": "Wave Scale",
+      "value": "波浪缩放"
+    },
+    {
+      "key": "Wave Speed",
+      "value": "波浪速度"
+    },
+    {
+      "key": "Wave Strength",
+      "value": "波浪强度"
+    },
+    {
+      "key": "Wave Sway",
+      "value": "波浪摇摆"
+    },
+    {
+      "key": "Waveform",
+      "value": "波形"
+    },
+    {
+      "key": "Waves",
+      "value": "波浪"
+    },
+    {
+      "key": "Wetness",
+      "value": "湿润度"
+    },
+    {
+      "key": "Wetness Map",
+      "value": "湿润度贴图"
+    },
+    {
+      "key": "What the baked maps hold",
+      "value": "查看烘焙贴图的内容和状态"
+    },
+    {
+      "key": "When enabled this material will ignore Enlighten realtime GI.",
+      "value": "启用后，该材质将忽略 Enlighten 实时 GI。"
+    },
+    {
+      "key": "Where the placed foam goes.\n\nMask:\nWhere the Foam Map is white.\n\nVertex Color:\nWhere a channel of the mesh's vertex colors is bright.",
+      "value": "选择泡沫的分布依据。\n\n遮罩\n泡沫贴图的白色区域。\n\n顶点颜色\n网格顶点颜色中所选通道较亮的区域。"
+    },
+    {
+      "key": "Where the reflections come from.\n\nEnvironment:\nThe world's reflection probes.\n\nCubemap:\nA cubemap you provide.\n\nMirror:\nReal VRChat mirror reflections, from a VRChat mirror that uses this shader as its custom shader.",
+      "value": "选择反射来源。\n\n环境\n使用世界中的反射探针。\n\n立方体贴图\n使用手动指定的立方体贴图。\n\n镜面\n使用 VRChat 镜子的实时反射。需要将此着色器指定为该镜子的自定义着色器。"
+    },
+    {
+      "key": "Which two axis should be used as UVs for sampling textures",
+      "value": "应该使用哪两个轴作为UVs来采样贴图"
+    },
+    {
+      "key": "While the environment lighting is brighter than the threshold value, emission will be off. As lighting gets darker, crossing the threshold value, it will get fade on and reach maximum brightness.",
+      "value": "当环境照明比阈值亮时，自发光将关闭。当灯光变暗并超过阈值时，它将逐渐淡出并达到最大亮度。"
+    },
+    {
+      "key": "Width",
+      "value": "宽度"
+    },
+    {
+      "key": "Will only display the outline outside the mesh.",
+      "value": "只会显示网格外部的描边。"
+    },
+    {
+      "key": "Wind",
+      "value": "风"
+    },
+    {
+      "key": "Window Brightness",
+      "value": "窗口亮度"
+    },
+    {
+      "key": "Wire Opacity",
+      "value": "线框不透明度"
+    },
+    {
+      "key": "Wireframe",
+      "value": "线框"
+    },
+    {
+      "key": "Wireframe ",
+      "value": "线框 "
+    },
+    {
+      "key": "Wireframe Color",
+      "value": "线框颜色"
+    },
+    {
+      "key": "Wireframe Preview",
+      "value": "线框预览"
+    },
+    {
+      "key": "Wobble",
+      "value": "晃动"
+    },
+    {
+      "key": "Workflow",
+      "value": "工作流"
+    },
+    {
+      "key": "World",
+      "value": "世界"
+    },
+    {
+      "key": "Wrapping",
+      "value": "环绕"
+    },
+    {
+      "key": "Wrapping Factor",
+      "value": "环绕系数"
+    },
+    {
+      "key": "Write Depth",
+      "value": "写入深度"
+    },
+    {
+      "key": "X Scale",
+      "value": "X 缩放"
+    },
+    {
+      "key": "Y Axis Only",
+      "value": "仅 Y 轴"
+    },
+    {
+      "key": "Y Scale",
+      "value": "Y 缩放"
+    },
+    {
+      "key": "Z Fail Operation",
+      "value": "Z 失败操作"
+    },
+    {
+      "key": "ZTest",
+      "value": "Z 测试"
+    },
+    {
+      "key": "ZWrite",
+      "value": "Z 写入"
+    },
+    {
+      "key": "Zero",
+      "value": "归零"
+    },
+    {
+      "key": "Zoom",
+      "value": "缩放"
+    },
+    {
+      "key": "Zoom ",
+      "value": "缩放 "
+    },
+    {
+      "key": "baked in {0} s",
+      "value": "烘焙耗时 {0} 秒"
+    },
+    {
+      "key": "tanoise:\nLooks very similar to simplex but much more performant. This should pretty much always be used.\n\nSimplex: 4D Simplex noise, much more expensive than tanoise, but looks a bit better.",
+      "value": "tanoise：\n外观与 Simplex 非常相似，但性能开销更低，通常应优先使用。\n\nSimplex：4D Simplex 噪波，性能开销高于 tanoise，但外观略好。"
+    },
+    {
+      "key": "{0} cm texels",
+      "value": "每纹素 {0} 厘米"
+    }
+  ]
+}

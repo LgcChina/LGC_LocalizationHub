@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "patches": [
+    {
+      "id": "bakery",
+      "version": "1.0.0",
+      "minHub": "0.4.0",
+      "bytes": 70316,
+      "sha256": "c072d66da1b7eccf988ee7c1f11b733906bbc5bc4d0ed94a258a629440cc337f"
+    },
+    {
+      "id": "mochie",
+      "version": "1.0.0",
+      "minHub": "0.4.0",
+      "bytes": 129621,
+      "sha256": "20b8aa20bab13901087585512c3eaf48488d91c6509422b031392f204423accf"
+    }
+  ]
+}
