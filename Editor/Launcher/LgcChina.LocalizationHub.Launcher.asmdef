@@ -1,0 +1,6 @@
+{
+  "name": "LgcChina.LocalizationHub.Launcher",
+  "includePlatforms": ["Editor"],
+  "overrideReferences": true,
+  "autoReferenced": false
+}

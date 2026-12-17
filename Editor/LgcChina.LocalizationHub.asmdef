@@ -1,0 +1,9 @@
+{
+  "name": "LgcChina.LocalizationHub",
+  "rootNamespace": "LgcChina.LocalizationHub",
+  "includePlatforms": ["Editor"],
+  "autoReferenced": true,
+  "overrideReferences": false,
+  "defineConstraints": ["LGC_HUB_SDK"],
+  "versionDefines": [{"name":"com.vrchat.base","expression":"0.0.0","define":"LGC_HUB_SDK"}]
+}
